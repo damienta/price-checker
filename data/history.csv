@@ -548,3 +548,8 @@ checked_at,item_id,source,seller,price,currency,condition,in_stock,kind,url,titl
 2026-12-04T15:21:16+00:00,airpods-pro-3,Apple,,219.0,GBP,new,,price,https://www.apple.com/uk/shop/product/MFHP4ZM/A/airpods-pro-3,AirPods Pro 3,trusted
 2026-12-04T15:21:16+00:00,airpods-pro-3,KRCS,,219.0,GBP,new,,price,https://www.krcs.co.uk/airpods-pro-3,AirPods Pro 3,trusted
 2026-12-04T15:21:16+00:00,airpods-4-anc,PriceSpy,cheapest of 7 shops,107.49,GBP,new,true,price,https://pricespy.co.uk/product.php?p=13854647,Apple AirPods 4 Active Noise Cancellation Wireless In-ear - White,unverified
+2026-12-05T15:55:46+00:00,airpods-pro-3,PriceSpy,cheapest of 12 shops,176.99,GBP,new,true,price,https://pricespy.co.uk/product.php?p=15415649,Apple AirPods Pro 3 2025 - White,unverified
+2026-12-05T15:55:46+00:00,airpods-pro-3,Apple,,219.0,GBP,new,,price,https://www.apple.com/uk/shop/product/MFHP4ZM/A/airpods-pro-3,AirPods Pro 3,trusted
+2026-12-05T15:55:46+00:00,airpods-pro-3,KRCS,,219.0,GBP,new,,price,https://www.krcs.co.uk/airpods-pro-3,AirPods Pro 3,trusted
+2026-12-05T15:55:46+00:00,airpods-pro-3,HotUKDeals,EE Tech &amp; Gaming,184.0,GBP,new,,deal,https://www.hotukdeals.com/deals/apple-airpods-pro-3-5056544,Apple AirPods Pro 3,unverified
+2026-12-05T15:55:46+00:00,airpods-4-anc,PriceSpy,cheapest of 7 shops,107.49,GBP,new,true,price,https://pricespy.co.uk/product.php?p=13854647,Apple AirPods 4 Active Noise Cancellation Wireless In-ear - White,unverified
