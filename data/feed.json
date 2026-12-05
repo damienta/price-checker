@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:55:15+00:00",
+  "generated_at": "2026-12-05T00:55:23+00:00",
   "interests": {
     "tags": [
       "headphones",
@@ -17,20 +17,89 @@
   },
   "deals": [
     {
-      "id": "5056331",
-      "title": "Chorus | PS4/PS5",
-      "url": "https://www.hotukdeals.com/deals/chorus-ps4ps5-5056331",
-      "price": 2.99,
+      "id": "5056544",
+      "title": "Apple AirPods Pro 3",
+      "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-5056544",
+      "price": 184.0,
+      "merchant": "EE Tech &amp; Gaming",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/oemmX/5056544_1/re/300x300/qt/55/5056544_1.jpg",
+      "posted_at": "2026-12-04T22:01:24+00:00",
+      "temperature": null,
+      "score": 89.43,
+      "reasons": [
+        "On your watchlist: Apple AirPods Pro 3",
+        "You follow headphones",
+        "In Electronics"
+      ],
+      "feeds": [
+        "tag/headphones",
+        "tag/apple",
+        "tag/airpods-pro",
+        "tag/apple-airpods"
+      ],
+      "watchlist_item": "airpods-pro-3"
+    },
+    {
+      "id": "5054791",
+      "title": "Free multiplayer weekend on playstation plus 5th December",
+      "url": "https://www.hotukdeals.com/deals/free-multiplayer-weekend-on-playstation-plus-5th-december-5054791",
+      "price": null,
       "merchant": "Playstation Store",
       "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/MzE8t/5056331_1/re/300x300/qt/55/5056331_1.jpg",
-      "posted_at": "2026-12-04T17:35:10+00:00",
-      "temperature": 126,
-      "score": 64.41,
+      "image": "https://images.hotukdeals.com/threads/raw/3N7wq/5054791_1/re/300x300/qt/55/5054791_1.jpg",
+      "posted_at": "2026-12-05T00:10:00+00:00",
+      "temperature": 565,
+      "score": 70.94,
       "reasons": [
         "You follow gaming",
         "In Gaming",
-        "Hot: 126°"
+        "Hot: 565°"
+      ],
+      "feeds": [
+        "hot",
+        "new",
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056275",
+      "title": "Apple iPhone 17 256 GB: 6.3-inch Display with ProMotion, A19 Chip, Lavender with discount",
+      "url": "https://www.hotukdeals.com/deals/apple-iphone-17-256gb-5056275",
+      "price": 775.02,
+      "merchant": "Amazon",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/5UfLa/5056275_1/re/300x300/qt/55/5056275_1.jpg",
+      "posted_at": "2026-12-05T00:05:29+00:00",
+      "temperature": 117,
+      "score": 62.82,
+      "reasons": [
+        "You follow apple",
+        "In Electronics",
+        "Hot: 117°"
+      ],
+      "feeds": [
+        "hot",
+        "tag/apple"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056485",
+      "title": "Hot Wheels Infinite Rush - Standard Edition (Nintendo Switch 2) - Delayed Dispatch",
+      "url": "https://www.hotukdeals.com/deals/hot-wheels-infinite-rush-standard-edition-nintendo-switch-2-5056485",
+      "price": 24.99,
+      "merchant": "Amazon",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/ME7km/5056485_1/re/300x300/qt/55/5056485_1.jpg",
+      "posted_at": "2026-12-04T23:26:21+00:00",
+      "temperature": 117,
+      "score": 61.26,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming",
+        "Hot: 117°"
       ],
       "feeds": [
         "hot",
@@ -39,88 +108,568 @@
       "watchlist_item": ""
     },
     {
-      "id": "5056217",
-      "title": "Sennheiser HD 560S Open-Back Over-Ear Reference Headphones Black - w/code Sold by STOCSUK (UK Mainland)",
-      "url": "https://www.hotukdeals.com/deals/sennheiser-hd-560s-open-back-over-ear-reference-headphones-black-sold-by-stocsuk-5056217",
-      "price": 75.59,
-      "merchant": "eBay",
-      "category": "Electronics",
-      "image": "https://images.hotukdeals.com/threads/raw/QsfXf/5056217_1/re/300x300/qt/55/5056217_1.jpg",
-      "posted_at": "2026-12-04T17:33:04+00:00",
-      "temperature": 113,
-      "score": 63.77,
+      "id": "5055554",
+      "title": "LEGO Botanicals Rocking Plants 11506 - Blackburn",
+      "url": "https://www.hotukdeals.com/deals/lego-botanicals-rocking-plants-blackburn-5055554",
+      "price": 12.99,
+      "merchant": "Aldi",
+      "category": "Family & Kids",
+      "image": "https://images.hotukdeals.com/threads/raw/GLDYY/5055554_1/re/300x300/qt/55/5055554_1.jpg",
+      "posted_at": "2026-12-05T00:38:10+00:00",
+      "temperature": 107,
+      "score": 48.86,
       "reasons": [
-        "You follow headphones",
-        "In Electronics",
-        "Hot: 113°"
+        "You follow lego",
+        "Hot: 107°"
       ],
       "feeds": [
         "hot",
+        "tag/lego"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056569",
+      "title": "Sonos Era 100 SL Wi-Fi & Bluetooth Stereo Smart Speaker (Black)",
+      "url": "https://www.hotukdeals.com/deals/sonos-era-100-sl-wi-fi-bluetooth-stereo-smart-speaker-black-5056569",
+      "price": 109.39,
+      "merchant": "Amazon Germany",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/aYTUX/5056569_1/re/300x300/qt/55/5056569_1.jpg",
+      "posted_at": "2026-12-04T23:52:50+00:00",
+      "temperature": 167,
+      "score": 40.06,
+      "reasons": [
+        "In Electronics",
+        "Hot: 167°"
+      ],
+      "feeds": [
+        "hot"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056604",
+      "title": "Death Stranding Director's Cut - Xbox Series X/S & PC",
+      "url": "https://www.hotukdeals.com/deals/death-stranding-directors-cut-xbox-series-xs-pc-5056604",
+      "price": 9.99,
+      "merchant": "Loaded",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/BZ3Ln/5056604_1/re/300x300/qt/55/5056604_1.jpg",
+      "posted_at": "2026-12-05T00:47:06+00:00",
+      "temperature": null,
+      "score": 39.79,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "new",
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056597",
+      "title": "SANDISK microSD Card 256GB, Super Mario Super Star Edition. Up to 100MB/s Read Speeds. Also, officially licenced for Nintendo Switch",
+      "url": "https://www.hotukdeals.com/deals/sandisk-microsd-card-256gb-super-mario-super-star-edition-up-to-100mbs-read-speeds-also-officially-licenced-for-nintendo-switch-5056597",
+      "price": 31.17,
+      "merchant": "Amazon",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/l0dvy/5056597_1/re/300x300/qt/55/5056597_1.jpg",
+      "posted_at": "2026-12-05T00:29:29+00:00",
+      "temperature": null,
+      "score": 39.34,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "new",
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056427",
+      "title": "Tapo L530E(2-Pack) E27 Smart Bulb Multicolour Dimmable LED Light Bulb",
+      "url": "https://www.hotukdeals.com/deals/tapo-l530e2-pack-e27-smart-bulb-multicolour-dimmable-led-light-bulb-5056427",
+      "price": 12.99,
+      "merchant": "Amazon",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/O2iCV/5056427_1/re/300x300/qt/55/5056427_1.jpg",
+      "posted_at": "2026-12-05T00:14:18+00:00",
+      "temperature": 124,
+      "score": 39.12,
+      "reasons": [
+        "In Electronics",
+        "Hot: 124°"
+      ],
+      "feeds": [
+        "hot"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056563",
+      "title": "Samsung T9 MicroSD Memory Card, 256GB (Read Up To 200MB/s, Write Up To 130MB/s) - Discount At Checkout",
+      "url": "https://www.hotukdeals.com/deals/samsung-t9-microsd-memory-card-256gb-read-up-to-200mbs-write-up-to-130mbs-discount-at-checkout-5056563",
+      "price": 44.55,
+      "merchant": "Amazon",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/CCiJQ/5056563_1/re/300x300/qt/55/5056563_1.jpg",
+      "posted_at": "2026-12-05T00:34:21+00:00",
+      "temperature": 104,
+      "score": 38.73,
+      "reasons": [
+        "In Electronics",
+        "Hot: 104°"
+      ],
+      "feeds": [
+        "hot"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5055469",
+      "title": "SANDISK HIGH Endurance microSD Card + Adapter 256GB V30, 4K UHD, Full HD, C10, U3 - Voucher price",
+      "url": "https://www.hotukdeals.com/deals/sandisk-high-endurance-microsd-card-adapter-256gb-v30-4k-uhd-full-hd-c10-u3-ideal-for-dash-cam-and-home-monitoring-systems-5055469",
+      "price": 49.49,
+      "merchant": "Amazon",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/AHDXI/5055469_1/re/300x300/qt/55/5055469_1.jpg",
+      "posted_at": "2026-12-05T00:35:04+00:00",
+      "temperature": 102,
+      "score": 38.65,
+      "reasons": [
+        "In Electronics",
+        "Hot: 102°"
+      ],
+      "feeds": [
+        "hot"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056420",
+      "title": "Razer BlackShark V2 X PS, Xbox, Switch & PC Wired Gaming Headset - Black ( free click and collect )",
+      "url": "https://www.hotukdeals.com/deals/razer-blackshark-v2-x-ps-xbox-switch-pc-wired-gaming-headset-black-free-click-and-collect-5056420",
+      "price": 19.99,
+      "merchant": "Argos",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/LEkzz/5056420_1/re/300x300/qt/55/5056420_1.jpg",
+      "posted_at": "2026-12-05T00:02:00+00:00",
+      "temperature": null,
+      "score": 38.65,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "new",
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5055306",
+      "title": "Nod: Sleep sounds, white noise - FREE Premium Lifetime (iOS)",
+      "url": "https://www.hotukdeals.com/deals/nod-sleep-sounds-white-noise-free-premium-lifetime-ios-5055306",
+      "price": null,
+      "merchant": "iTunes",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/jC5Rl/5055306_1/re/300x300/qt/55/5055306_1.jpg",
+      "posted_at": "2026-12-04T23:12:33+00:00",
+      "temperature": 140,
+      "score": 38.19,
+      "reasons": [
+        "In Electronics",
+        "Hot: 140°"
+      ],
+      "feeds": [
+        "hot"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056576",
+      "title": "Indiana Jones and the Great Circle PS5 Premium Edition",
+      "url": "https://www.hotukdeals.com/deals/iindiana-jones-and-the-great-circle-ps5-5056576",
+      "price": 49.99,
+      "merchant": "Playstation Store",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/3QerS/5056576_1/re/300x300/qt/55/5056576_1.jpg",
+      "posted_at": "2026-12-04T23:26:12+00:00",
+      "temperature": null,
+      "score": 37.77,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056572",
+      "title": "Marvel's Guardians of the Galaxy: Encore Edition (Nintendo Switch 2 Game) Game Key Card",
+      "url": "https://www.hotukdeals.com/deals/marvels-guardians-of-the-galaxy-encore-edition-nintendo-switch-2-5056572",
+      "price": 29.99,
+      "merchant": "Amazon",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/6Rate/5056572_1/re/300x300/qt/55/5056572_1.jpg",
+      "posted_at": "2026-12-04T23:13:48+00:00",
+      "temperature": null,
+      "score": 37.48,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056510",
+      "title": "Logitech MX Vertical Ergonomic Mouse",
+      "url": "https://www.hotukdeals.com/deals/logitech-mx-vertical-ergonomic-mouse-5056510",
+      "price": 43.99,
+      "merchant": "Amazon",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/bXpzd/5056510_1/re/300x300/qt/55/5056510_1.jpg",
+      "posted_at": "2026-12-04T23:15:31+00:00",
+      "temperature": 112,
+      "score": 37.18,
+      "reasons": [
+        "In Electronics",
+        "Hot: 112°"
+      ],
+      "feeds": [
+        "hot"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056567",
+      "title": "Teenage Mutant Ninja Turtles TMNT Shredder's Revenge - Ultimate Edition (PC Steam / Steam Deck) W/Code Sold by Alien Games",
+      "url": "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-tmnt-shredders-revenge-ultimate-edition-pc-steam-steam-deck-sold-by-alien-games-w-code-5056567",
+      "price": 1.83,
+      "merchant": "Eneba",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/dM9mS/5056567_1/re/300x300/qt/55/5056567_1.jpg",
+      "posted_at": "2026-12-04T23:00:10+00:00",
+      "temperature": null,
+      "score": 37.15,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056566",
+      "title": "Teenage Mutant Ninja Turtles TMNT Splintered Fate (PC Steam / Steam Deck) sold by Game Garden - w/ code",
+      "url": "https://www.hotukdeals.com/deals/teenage-mutant-ninja-turtles-tmnt-splintered-fate-pc-steam-steam-deck-sold-by-game-garden-w-code-5056566",
+      "price": 1.56,
+      "merchant": "Eneba",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/1aLaD/5056566_1/re/300x300/qt/55/5056566_1.jpg",
+      "posted_at": "2026-12-04T22:58:00+00:00",
+      "temperature": null,
+      "score": 37.1,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056565",
+      "title": "Atari 50: The Anniversary Celebration (PC Steam) sold by HoGames - w/ code",
+      "url": "https://www.hotukdeals.com/deals/atari-50-the-anniversary-celebration-pc-steam-sold-by-hogames-w-code-5056565",
+      "price": 2.04,
+      "merchant": "Eneba",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/jgZGt/5056565_1/re/300x300/qt/55/5056565_1.jpg",
+      "posted_at": "2026-12-04T22:53:29+00:00",
+      "temperature": null,
+      "score": 36.99,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056560",
+      "title": "JBL Tour Pro 3, True Wireless Noise Cancelling Earbuds, Black",
+      "url": "https://www.hotukdeals.com/deals/jbl-tour-pro-3-ps12599-delivered-from-amazoncouk-5056560",
+      "price": 125.99,
+      "merchant": "Amazon",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/IhOL0/5056560_1/re/300x300/qt/55/5056560_1.jpg",
+      "posted_at": "2026-12-04T22:31:48+00:00",
+      "temperature": null,
+      "score": 36.48,
+      "reasons": [
+        "You follow headphones",
+        "In Electronics"
+      ],
+      "feeds": [
         "tag/headphones"
       ],
       "watchlist_item": ""
     },
     {
-      "id": "5056065",
-      "title": "Grand Theft Auto VI + The Vintage Vice City Pack – PS5",
-      "url": "https://www.hotukdeals.com/deals/grand-theft-auto-vi-gta-6-bonus-ps5-digital-download-5056065",
-      "price": 59.99,
-      "merchant": "Loaded",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/ijgmN/5056065_1/re/300x300/qt/55/5056065_1.jpg",
-      "posted_at": "2026-12-04T15:06:29+00:00",
-      "temperature": 214,
-      "score": 61.01,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming",
-        "Hot: 214°"
-      ],
-      "feeds": [
-        "hot",
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056134",
-      "title": "Disco Elysium - The Final Cut (Nintendo Switch)",
-      "url": "https://www.hotukdeals.com/deals/disco-elysium-the-final-cut-nintendo-switch-5056134",
-      "price": 8.99,
-      "merchant": "Nintendo eShop",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/5HA6z/5056134_1/re/300x300/qt/55/5056134_1.jpg",
-      "posted_at": "2026-12-04T14:44:00+00:00",
-      "temperature": 155,
-      "score": 58.66,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming",
-        "Hot: 155°"
-      ],
-      "feeds": [
-        "hot",
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056328",
-      "title": "Amazon Echo Show 8 (Show 11 £139.99) — With Upgrade Offer No Return (Selected Accounts Who Currently Own A Device)",
-      "url": "https://www.hotukdeals.com/deals/amazon-echo-show-8-show-11-ps13999-upgrade-offer-without-returning-device-selected-accounts-who-currently-own-a-device-5056328",
-      "price": 79.99,
+      "id": "5056547",
+      "title": "Sony WH-CH530 Wireless Bluetooth Headphones - Cobalt",
+      "url": "https://www.hotukdeals.com/deals/sony-wh-ch530-wireless-bluetooth-headphones-cobalt-5056547",
+      "price": 35.0,
       "merchant": "Amazon",
       "category": "Electronics",
-      "image": "https://images.hotukdeals.com/threads/raw/9LHo6/5056328_1/re/300x300/qt/55/5056328_1.jpg",
-      "posted_at": "2026-12-04T16:45:46+00:00",
-      "temperature": 316,
-      "score": 43.05,
+      "image": "https://images.hotukdeals.com/threads/raw/zil4A/5056547_1/re/300x300/qt/55/5056547_1.jpg",
+      "posted_at": "2026-12-04T22:09:42+00:00",
+      "temperature": null,
+      "score": 35.96,
       "reasons": [
-        "In Electronics",
-        "Hot: 316°"
+        "You follow headphones",
+        "In Electronics"
       ],
       "feeds": [
-        "hot"
+        "tag/headphones"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056543",
+      "title": "Apple MacBook Neo 2026 13in A18 Pro 8GB 256GB / £749 for 512gb",
+      "url": "https://www.hotukdeals.com/deals/apple-macbook-neo-2026-13in-a18-pro-8gb-256gb-ps749-for-512gb-5056543",
+      "price": 649.0,
+      "merchant": "Argos",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/mvMHf/5056543_1/re/300x300/qt/55/5056543_1.jpg",
+      "posted_at": "2026-12-04T21:59:52+00:00",
+      "temperature": null,
+      "score": 35.74,
+      "reasons": [
+        "You follow apple",
+        "In Electronics"
+      ],
+      "feeds": [
+        "tag/apple"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056529",
+      "title": "Bose QuietComfort Ultra Headphones (2nd Gen) - Black - With Code",
+      "url": "https://www.hotukdeals.com/deals/bose-quietcomfort-ultra-headphones-2nd-gen-black-ps259-with-code-jbc12630-5056529",
+      "price": 259.0,
+      "merchant": "Joybuy",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/VTu0Z/5056529_1/re/300x300/qt/55/5056529_1.jpg",
+      "posted_at": "2026-12-04T21:02:59+00:00",
+      "temperature": null,
+      "score": 34.46,
+      "reasons": [
+        "You follow headphones",
+        "In Electronics"
+      ],
+      "feeds": [
+        "tag/headphones"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056524",
+      "title": "Bowers & Wilkins Px8 Noise Cancelling Headphones, Black Shipper / Seller Amazon EU",
+      "url": "https://www.hotukdeals.com/deals/bowers-wilkins-px8-noise-cancelling-headphones-black-5056524",
+      "price": 292.91,
+      "merchant": "Amazon",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/EHEEk/5056524_1/re/300x300/qt/55/5056524_1.jpg",
+      "posted_at": "2026-12-04T20:38:41+00:00",
+      "temperature": null,
+      "score": 33.92,
+      "reasons": [
+        "You follow headphones",
+        "In Electronics"
+      ],
+      "feeds": [
+        "tag/headphones"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056517",
+      "title": "The festive 30% OFF voucher for purchases in your favourite games on Samsung Galaxy Store",
+      "url": "https://www.hotukdeals.com/vouchers/the-festive-30-off-voucher-for-purchases-in-your-favourite-games-on-samsung-galaxy-store-5056517",
+      "price": null,
+      "merchant": "Samsung",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/merchants/raw/avatar/5421_2/re/352x352/qt/60/5421_2.jpg",
+      "posted_at": "2026-12-04T20:13:39+00:00",
+      "temperature": null,
+      "score": 33.38,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056512",
+      "title": "Days Gone (PC Steam / Steam Deck) - Sold by KeyVerse - w/ code",
+      "url": "https://www.hotukdeals.com/deals/days-gone-pc-steam-steam-deck-sold-by-keyverse-w-code-5056512",
+      "price": 7.78,
+      "merchant": "Eneba",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/TDDcp/5056512_1/re/300x300/qt/55/5056512_1.jpg",
+      "posted_at": "2026-12-04T20:01:26+00:00",
+      "temperature": null,
+      "score": 33.12,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056511",
+      "title": "Apple Watch SE 3 GPS, 40mm, Sport Band, Starlight or Midnight",
+      "url": "https://www.hotukdeals.com/deals/apple-watch-se-3-gps-40mm-sport-band-starlight-or-midnight-5056511",
+      "price": 199.0,
+      "merchant": "John Lewis &amp; Partners",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/dVtcw/5056511_1/re/300x300/qt/55/5056511_1.jpg",
+      "posted_at": "2026-12-04T19:54:50+00:00",
+      "temperature": null,
+      "score": 32.98,
+      "reasons": [
+        "You follow apple",
+        "In Electronics"
+      ],
+      "feeds": [
+        "tag/apple"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056498",
+      "title": "Apple AirPods 5 with Wireless Charging Case Wireless Earbuds - discount at checkout",
+      "url": "https://www.hotukdeals.com/deals/apple-airpods-5-with-wireless-charging-case-wireless-earbuds-discount-at-checkout-5056498",
+      "price": 117.98,
+      "merchant": "Amazon",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/ZATeh/5056498_1/re/300x300/qt/55/5056498_1.jpg",
+      "posted_at": "2026-12-04T19:34:01+00:00",
+      "temperature": null,
+      "score": 32.54,
+      "reasons": [
+        "You follow headphones",
+        "In Electronics"
+      ],
+      "feeds": [
+        "tag/headphones",
+        "tag/apple",
+        "tag/apple-airpods"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056494",
+      "title": "Thrustmaster TS-PC Racer Ferrari 488 Challenge Edition Racing Wheel - PC",
+      "url": "https://www.hotukdeals.com/deals/thrustmaster-ts-pc-racer-ferrari-488-challenge-edition-racing-wheel-pc-5056494",
+      "price": 94.1,
+      "merchant": "Amazon",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/EH4Fx/5056494_1/re/300x300/qt/55/5056494_1.jpg",
+      "posted_at": "2026-12-04T19:28:32+00:00",
+      "temperature": null,
+      "score": 32.43,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056484",
+      "title": "Minecraft - Xbox One & Xbox Series X|S Digital Global Key - With Code - Sold by Gameworld.GG",
+      "url": "https://www.hotukdeals.com/deals/minecraft-xbox-one-xbox-series-xs-digital-global-key-with-code-sold-by-gameworldgg-5056484",
+      "price": 6.07,
+      "merchant": "Eneba",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/6gaiM/5056484_1/re/300x300/qt/55/5056484_1.jpg",
+      "posted_at": "2026-12-04T19:11:15+00:00",
+      "temperature": null,
+      "score": 32.07,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056455",
+      "title": "Free Jak and Daxter PlayStation Avatars - With Code",
+      "url": "https://www.hotukdeals.com/deals/free-jak-and-daxter-playstation-avatars-5056455",
+      "price": null,
+      "merchant": "Playstation Store",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/vdzDf/5056455_1/re/300x300/qt/55/5056455_1.jpg",
+      "posted_at": "2026-12-04T18:12:13+00:00",
+      "temperature": null,
+      "score": 30.88,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056446",
+      "title": "Refurbished Apple TV 4K 64GB (3rd Generation) Wi-Fi from Apple",
+      "url": "https://www.hotukdeals.com/deals/refurbished-apple-tv-4k-64gb-3rd-generation-wi-fi-from-apple-5056446",
+      "price": 169.0,
+      "merchant": "Apple Store",
+      "category": "Electronics",
+      "image": "https://images.hotukdeals.com/threads/raw/XO1Nf/5056446_1/re/300x300/qt/55/5056446_1.jpg",
+      "posted_at": "2026-12-04T17:55:32+00:00",
+      "temperature": null,
+      "score": 30.55,
+      "reasons": [
+        "You follow apple",
+        "In Electronics"
+      ],
+      "feeds": [
+        "tag/apple"
       ],
       "watchlist_item": ""
     },
@@ -134,13 +683,12 @@
       "image": "https://images.hotukdeals.com/threads/raw/DJtQu/5056428_1/re/300x300/qt/55/5056428_1.jpg",
       "posted_at": "2026-12-04T17:32:36+00:00",
       "temperature": null,
-      "score": 39.42,
+      "score": 30.11,
       "reasons": [
         "You follow gaming",
         "In Gaming"
       ],
       "feeds": [
-        "new",
         "tag/gaming"
       ],
       "watchlist_item": ""
@@ -155,34 +703,13 @@
       "image": "https://images.hotukdeals.com/threads/raw/hXPDD/5056425_1/re/300x300/qt/55/5056425_1.jpg",
       "posted_at": "2026-12-04T17:28:42+00:00",
       "temperature": null,
-      "score": 39.32,
+      "score": 30.03,
       "reasons": [
         "You follow gaming",
         "In Gaming"
       ],
       "feeds": [
-        "new",
         "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056046",
-      "title": "2 for £3: Destiny 1/2 - PS4 etc, 2 for £5 or 4 for £8 - Overwatch, Fallout 4 - Xbox One etc, 2 for £10: Final Fantasy NY etc - Used",
-      "url": "https://www.hotukdeals.com/deals/2-for-ps3-destiny-12-ps4-etc-2-for-ps5-or-4-for-ps8-overwatch-fallout-4-xbox-one-etc-2-for-ps10-final-fantasy-ny-eve-valkyrie-etc-5056046",
-      "price": 3.0,
-      "merchant": "musicMagpie",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/5wRC0/5056046_1/re/300x300/qt/55/5056046_1.jpg",
-      "posted_at": "2026-12-04T17:27:16+00:00",
-      "temperature": 117,
-      "score": 39.15,
-      "reasons": [
-        "In Gaming",
-        "Hot: 117°"
-      ],
-      "feeds": [
-        "hot"
       ],
       "watchlist_item": ""
     },
@@ -196,7 +723,7 @@
       "image": "https://images.hotukdeals.com/threads/raw/QxqHD/5056402_1/re/300x300/qt/55/5056402_1.jpg",
       "posted_at": "2026-12-04T17:03:48+00:00",
       "temperature": null,
-      "score": 38.7,
+      "score": 29.55,
       "reasons": [
         "You follow gaming",
         "In Gaming"
@@ -216,33 +743,13 @@
       "image": "https://images.hotukdeals.com/threads/raw/MHlv0/5056400_1/re/300x300/qt/55/5056400_1.jpg",
       "posted_at": "2026-12-04T17:01:29+00:00",
       "temperature": null,
-      "score": 38.64,
+      "score": 29.51,
       "reasons": [
         "You follow gaming",
         "In Gaming"
       ],
       "feeds": [
         "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5055778",
-      "title": "Fallout 76, Starship Troopers: Extermination, Across the Obelisk & EVERYBODY'S GOLF HOT SHOTS (PC/Steam) - Free To Play Weekend",
-      "url": "https://www.hotukdeals.com/deals/fallout-76-starship-troopers-extermination-across-the-obelisk-everybodys-golf-hot-shots-pcsteam-free-to-play-weekend-5055778",
-      "price": null,
-      "merchant": "Steam",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/Wbd1k/5055778_1/re/300x300/qt/55/5055778_1.jpg",
-      "posted_at": "2026-12-04T16:53:10+00:00",
-      "temperature": 125,
-      "score": 38.63,
-      "reasons": [
-        "In Gaming",
-        "Hot: 125°"
-      ],
-      "feeds": [
-        "hot"
       ],
       "watchlist_item": ""
     },
@@ -256,7 +763,7 @@
       "image": "https://images.hotukdeals.com/threads/raw/mYfVV/5056398_1/re/300x300/qt/55/5056398_1.jpg",
       "posted_at": "2026-12-04T16:58:33+00:00",
       "temperature": null,
-      "score": 38.57,
+      "score": 29.45,
       "reasons": [
         "You follow gaming",
         "In Gaming"
@@ -276,7 +783,7 @@
       "image": "https://images.hotukdeals.com/threads/raw/Xvirz/5056397_1/re/300x300/qt/55/5056397_1.jpg",
       "posted_at": "2026-12-04T16:55:50+00:00",
       "temperature": null,
-      "score": 38.5,
+      "score": 29.4,
       "reasons": [
         "You follow gaming",
         "In Gaming"
@@ -296,7 +803,7 @@
       "image": "https://images.hotukdeals.com/threads/raw/ENYbH/5056395_1/re/300x300/qt/55/5056395_1.jpg",
       "posted_at": "2026-12-04T16:55:13+00:00",
       "temperature": null,
-      "score": 38.49,
+      "score": 29.39,
       "reasons": [
         "You follow headphones",
         "In Electronics"
@@ -316,7 +823,7 @@
       "image": "https://images.hotukdeals.com/threads/raw/xjoYC/5056394_1/re/300x300/qt/55/5056394_1.jpg",
       "posted_at": "2026-12-04T16:54:40+00:00",
       "temperature": null,
-      "score": 38.47,
+      "score": 29.38,
       "reasons": [
         "You follow gaming",
         "In Gaming"
@@ -336,53 +843,13 @@
       "image": "https://images.hotukdeals.com/threads/raw/mMLja/5056388_1/re/300x300/qt/55/5056388_1.jpg",
       "posted_at": "2026-12-04T16:37:51+00:00",
       "temperature": null,
-      "score": 38.06,
+      "score": 29.07,
       "reasons": [
         "You follow gaming",
         "In Gaming"
       ],
       "feeds": [
         "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056160",
-      "title": "Thermalright Assassin King 120 SE WHITE ARGB CPU Air Cooler @ THERMALRIGHT.EUR/FBA",
-      "url": "https://www.hotukdeals.com/deals/thermalright-assassin-king-120-se-white-argb-cpu-air-cooler-at-thermalrighteurfba-5056160",
-      "price": 12.0,
-      "merchant": "Amazon",
-      "category": "Electronics",
-      "image": "https://images.hotukdeals.com/threads/raw/SCV88/5056160_1/re/300x300/qt/55/5056160_1.jpg",
-      "posted_at": "2026-12-04T14:56:50+00:00",
-      "temperature": 180,
-      "score": 37.54,
-      "reasons": [
-        "In Electronics",
-        "Hot: 180°"
-      ],
-      "feeds": [
-        "hot"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056255",
-      "title": "UGREEN Wireless Mouse, 40dB Silent, Ultra-long Battery Life (3 Colours available) - Sold By UGREEN GROUP LIMITED / FBA",
-      "url": "https://www.hotukdeals.com/deals/ugreen-wireless-mouse-40db-silent-ultra-long-battery-life-3-colours-available-sold-by-ugreen-group-limited-fba-5056255",
-      "price": 7.97,
-      "merchant": "Amazon",
-      "category": "Electronics",
-      "image": "https://images.hotukdeals.com/threads/raw/C9Dvb/5056255_1/re/300x300/qt/55/5056255_1.jpg",
-      "posted_at": "2026-12-04T14:45:43+00:00",
-      "temperature": 174,
-      "score": 37.12,
-      "reasons": [
-        "In Electronics",
-        "Hot: 174°"
-      ],
-      "feeds": [
-        "hot"
       ],
       "watchlist_item": ""
     },
@@ -396,13 +863,33 @@
       "image": "https://images.hotukdeals.com/threads/raw/ivZg2/5056363_1/re/300x300/qt/55/5056363_1.jpg",
       "posted_at": "2026-12-04T15:58:23+00:00",
       "temperature": null,
-      "score": 37.11,
+      "score": 28.34,
       "reasons": [
         "You follow headphones",
         "In Electronics"
       ],
       "feeds": [
         "tag/headphones"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5012647",
+      "title": "Free Bus Travel Kent Medway - Select Dates In December",
+      "url": "https://www.hotukdeals.com/deals/free-bus-travel-kent-medway-in-december-5012647",
+      "price": null,
+      "merchant": "GOV.UK",
+      "category": "Travel",
+      "image": "https://images.hotukdeals.com/threads/raw/cYhOg/5012647_1/re/300x300/qt/55/5012647_1.jpg",
+      "posted_at": "2026-12-05T00:10:00+00:00",
+      "temperature": 251,
+      "score": 27.99,
+      "reasons": [
+        "Hot: 251°"
+      ],
+      "feeds": [
+        "hot",
+        "new"
       ],
       "watchlist_item": ""
     },
@@ -416,7 +903,7 @@
       "image": "https://images.hotukdeals.com/threads/raw/YoEtN/5056342_1/re/300x300/qt/55/5056342_1.jpg",
       "posted_at": "2026-12-04T15:31:58+00:00",
       "temperature": null,
-      "score": 36.49,
+      "score": 27.86,
       "reasons": [
         "You follow gaming",
         "In Gaming"
@@ -436,7 +923,7 @@
       "image": "https://images.hotukdeals.com/threads/raw/mBB1O/5056337_1/re/300x300/qt/55/5056337_1.jpg",
       "posted_at": "2026-12-04T15:22:32+00:00",
       "temperature": null,
-      "score": 36.27,
+      "score": 27.69,
       "reasons": [
         "You follow headphones",
         "In Electronics"
@@ -456,7 +943,27 @@
       "image": "https://images.hotukdeals.com/threads/raw/5vV2F/5056334_1/re/300x300/qt/55/5056334_1.jpg",
       "posted_at": "2026-12-04T15:18:37+00:00",
       "temperature": null,
-      "score": 36.17,
+      "score": 27.62,
+      "reasons": [
+        "You follow gaming",
+        "In Gaming"
+      ],
+      "feeds": [
+        "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056331",
+      "title": "Chorus | PS4/PS5",
+      "url": "https://www.hotukdeals.com/deals/chorus-ps4ps5-5056331",
+      "price": 2.99,
+      "merchant": "Playstation Store",
+      "category": "Gaming",
+      "image": "https://images.hotukdeals.com/threads/raw/MzE8t/5056331_1/re/300x300/qt/55/5056331_1.jpg",
+      "posted_at": "2026-12-04T15:07:12+00:00",
+      "temperature": null,
+      "score": 27.42,
       "reasons": [
         "You follow gaming",
         "In Gaming"
@@ -476,33 +983,13 @@
       "image": "https://images.hotukdeals.com/threads/raw/H1uqM/5056324_1/re/300x300/qt/55/5056324_1.jpg",
       "posted_at": "2026-12-04T14:57:33+00:00",
       "temperature": null,
-      "score": 35.69,
+      "score": 27.25,
       "reasons": [
         "You follow gaming",
         "In Gaming"
       ],
       "feeds": [
         "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5055501",
-      "title": "Persona 4 Revival (PS5 / Xbox Series X) - Pre Order (18/02/2027) - 10% Discount Applied at Checkout",
-      "url": "https://www.hotukdeals.com/deals/persona-4-revival-ps5-xbox-series-x-pre-order-18022027-10-discount-applied-at-checkout-5055501",
-      "price": 53.99,
-      "merchant": "Currys",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/N5V9a/5055501_1/re/300x300/qt/55/5055501_1.jpg",
-      "posted_at": "2026-12-04T14:45:52+00:00",
-      "temperature": 125,
-      "score": 35.6,
-      "reasons": [
-        "In Gaming",
-        "Hot: 125°"
-      ],
-      "feeds": [
-        "hot"
       ],
       "watchlist_item": ""
     },
@@ -516,13 +1003,33 @@
       "image": "https://images.hotukdeals.com/threads/raw/bFhBc/5056293_1/re/300x300/qt/55/5056293_1.jpg",
       "posted_at": "2026-12-04T14:19:32+00:00",
       "temperature": null,
-      "score": 34.83,
+      "score": 26.6,
       "reasons": [
         "You follow gaming",
         "In Gaming"
       ],
       "feeds": [
         "tag/gaming"
+      ],
+      "watchlist_item": ""
+    },
+    {
+      "id": "5056210",
+      "title": "Huggies Pure 60pk",
+      "url": "https://www.hotukdeals.com/deals/huggies-pure-60pk-5056210",
+      "price": 0.59,
+      "merchant": "FarmFoods",
+      "category": "Family & Kids",
+      "image": "https://images.hotukdeals.com/threads/raw/MsD56/5056210_1/re/300x300/qt/55/5056210_1.jpg",
+      "posted_at": "2026-12-05T00:10:01+00:00",
+      "temperature": 183,
+      "score": 26.4,
+      "reasons": [
+        "Hot: 183°"
+      ],
+      "feeds": [
+        "hot",
+        "new"
       ],
       "watchlist_item": ""
     },
@@ -536,7 +1043,7 @@
       "image": "https://images.hotukdeals.com/threads/raw/RNZYF/5056289_1/re/300x300/qt/55/5056289_1.jpg",
       "posted_at": "2026-12-04T14:07:43+00:00",
       "temperature": null,
-      "score": 34.57,
+      "score": 26.4,
       "reasons": [
         "You follow headphones",
         "In Electronics"
@@ -556,7 +1063,7 @@
       "image": "https://images.hotukdeals.com/threads/raw/6WyL0/5056288_1/re/300x300/qt/55/5056288_1.jpg",
       "posted_at": "2026-12-04T14:05:40+00:00",
       "temperature": null,
-      "score": 34.52,
+      "score": 26.36,
       "reasons": [
         "You follow gaming",
         "In Gaming"
@@ -567,56 +1074,35 @@
       "watchlist_item": ""
     },
     {
-      "id": "5056275",
-      "title": "Apple iPhone 17 256 GB: 6.3-inch Display with ProMotion, A19 Chip, Lavender with discount",
-      "url": "https://www.hotukdeals.com/deals/apple-iphone-17-256gb-5056275",
-      "price": 775.02,
-      "merchant": "Amazon",
-      "category": "Electronics",
-      "image": "https://images.hotukdeals.com/threads/raw/5UfLa/5056275_1/re/300x300/qt/55/5056275_1.jpg",
-      "posted_at": "2026-12-04T13:48:43+00:00",
-      "temperature": null,
-      "score": 34.15,
+      "id": "5046425",
+      "title": "Free Bus Travel in Portsmouth - Includes First Bus, Stagecoach, Pompey Link",
+      "url": "https://www.hotukdeals.com/deals/free-bus-travel-portsmouth-5046425",
+      "price": null,
+      "merchant": "GOV.UK",
+      "category": "Travel",
+      "image": "https://images.hotukdeals.com/threads/raw/0lYKj/5046425_1/re/300x300/qt/55/5046425_1.jpg",
+      "posted_at": "2026-12-05T00:00:02+00:00",
+      "temperature": 176,
+      "score": 26.03,
       "reasons": [
-        "You follow apple",
-        "In Electronics"
+        "Hot: 176°"
       ],
       "feeds": [
-        "tag/apple"
+        "hot"
       ],
       "watchlist_item": ""
     },
     {
       "id": "5056273",
-      "title": "Resident Evil Requiem (PC Steam) sold by Digital Imperium w/ code",
+      "title": "Resident Evil Requiem (PC Steam) - Sold by Digital Imperium - w/ code",
       "url": "https://www.hotukdeals.com/deals/resident-evil-requiem-pc-steam-sold-by-digital-imperium-w-code-5056273",
-      "price": 25.03,
+      "price": 22.97,
       "merchant": "Eneba",
       "category": "Gaming",
       "image": "https://images.hotukdeals.com/threads/raw/ipkCV/5056273_1/re/300x300/qt/55/5056273_1.jpg",
       "posted_at": "2026-12-04T13:44:45+00:00",
       "temperature": null,
-      "score": 34.06,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056268",
-      "title": "PRAGMATA (PC Steam / Steam Deck) Sold by Digital Imperium W/Code",
-      "url": "https://www.hotukdeals.com/deals/pragmata-pc-steam-steam-deck-sold-by-digital-imperium-w-code-5056268",
-      "price": 22.22,
-      "merchant": "Eneba",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/DKXwV/5056268_1/re/300x300/qt/55/5056268_1.jpg",
-      "posted_at": "2026-12-04T13:41:16+00:00",
-      "temperature": null,
-      "score": 33.98,
+      "score": 26.01,
       "reasons": [
         "You follow gaming",
         "In Gaming"
@@ -636,7 +1122,7 @@
       "image": "https://images.hotukdeals.com/threads/raw/x4GTd/5056253_1/re/300x300/qt/55/5056253_1.jpg",
       "posted_at": "2026-12-04T13:18:33+00:00",
       "temperature": null,
-      "score": 33.49,
+      "score": 25.58,
       "reasons": [
         "You follow headphones",
         "In Electronics"
@@ -658,7 +1144,7 @@
       "image": "https://images.hotukdeals.com/threads/raw/jo76x/5056246_1/re/300x300/qt/55/5056246_1.jpg",
       "posted_at": "2026-12-04T13:11:52+00:00",
       "temperature": null,
-      "score": 33.35,
+      "score": 25.47,
       "reasons": [
         "You follow apple",
         "In Electronics"
@@ -669,76 +1155,16 @@
       "watchlist_item": ""
     },
     {
-      "id": "5056244",
-      "title": "Mouse P.I. For Hire - Amazon Luna Addition",
-      "url": "https://www.hotukdeals.com/deals/mouse-pi-for-hire-luna-standard-5056244",
-      "price": null,
-      "merchant": "Amazon",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/oSycC/5056244_1/re/300x300/qt/55/5056244_1.jpg",
-      "posted_at": "2026-12-04T13:08:11+00:00",
-      "temperature": null,
-      "score": 33.27,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056204",
-      "title": "Kirby and the World Beyond - Switch 2 Game - Digital Code",
-      "url": "https://www.hotukdeals.com/deals/kirby-and-the-world-beyond-digital-code-amazon-jp-5056204",
-      "price": 42.92,
-      "merchant": "Amazon Japan",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/6CDY9/5056204_1/re/300x300/qt/55/5056204_1.jpg",
-      "posted_at": "2026-12-04T12:44:19+00:00",
-      "temperature": null,
-      "score": 32.76,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056195",
-      "title": "CyberPowerPC Custom Gaming PC - RX9060 8GB + £74 ( AMD Ryzen 5 5500F / Intel Arc B570 10GB / 16GB / 512GB / B550 / 850W / WiFi )",
-      "url": "https://www.hotukdeals.com/deals/cyberpowerpc-amd-ryzen-custom-pc-rx9060gb-ps74-amd-ryzen-5-5500f-intel-arc-b570-10gb-16gb-512gb-850w-gold-pci-e-40-5056195",
-      "price": 808.8,
-      "merchant": "Cyberpower",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/1oiN0/5056195_1/re/300x300/qt/55/5056195_1.jpg",
-      "posted_at": "2026-12-04T12:19:23+00:00",
-      "temperature": null,
-      "score": 32.24,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056152",
-      "title": "Dyson OnTrac Headphones Copper & Ceramic Cinnabar",
-      "url": "https://www.hotukdeals.com/deals/dyson-ontrac-headphones-copper-ceramic-cinnabar-5056152",
-      "price": 199.99,
-      "merchant": "Dyson",
+      "id": "5056217",
+      "title": "Sennheiser HD 560S Open-Back Over-Ear Reference Headphones Black - w/code Sold by STOCSUK (UK Mainland)",
+      "url": "https://www.hotukdeals.com/deals/sennheiser-hd-560s-open-back-over-ear-reference-headphones-black-sold-by-stocsuk-5056217",
+      "price": 75.59,
+      "merchant": "eBay",
       "category": "Electronics",
-      "image": "https://images.hotukdeals.com/threads/raw/YM18h/5056152_1/re/300x300/qt/55/5056152_1.jpg",
-      "posted_at": "2026-12-04T11:19:20+00:00",
+      "image": "https://images.hotukdeals.com/threads/raw/QsfXf/5056217_1/re/300x300/qt/55/5056217_1.jpg",
+      "posted_at": "2026-12-04T12:35:09+00:00",
       "temperature": null,
-      "score": 31.02,
+      "score": 24.87,
       "reasons": [
         "You follow headphones",
         "In Electronics"
@@ -749,332 +1175,16 @@
       "watchlist_item": ""
     },
     {
-      "id": "5056144",
-      "title": "Gothic Classic - PlayStation 5",
-      "url": "https://www.hotukdeals.com/deals/gothic-classic-playstation-5-ps5-5056144",
-      "price": 19.91,
+      "id": "5056302",
+      "title": "L'Oréal Paris Elvive Dream Lengths Restoring Shampoo Refill pouch 500ml, w/voucher (£2.55 / £2.20 max S&S)",
+      "url": "https://www.hotukdeals.com/deals/loreal-paris-elvive-dream-lengths-restoring-shampoo-refill-pouch-500ml-ps220-max-ss-5056302",
+      "price": 2.73,
       "merchant": "Amazon",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/9EUQJ/5056144_1/re/300x300/qt/55/5056144_1.jpg",
-      "posted_at": "2026-12-04T11:10:12+00:00",
-      "temperature": null,
-      "score": 30.84,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056139",
-      "title": "Red Dead Redemption & Undead Nightmare (PS4)",
-      "url": "https://www.hotukdeals.com/deals/red-dead-redemption-playstation-4-ps4-5056139",
-      "price": 14.99,
-      "merchant": "Amazon",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/DD7eh/5056139_1/re/300x300/qt/55/5056139_1.jpg",
-      "posted_at": "2026-12-04T11:05:11+00:00",
-      "temperature": null,
-      "score": 30.74,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056135",
-      "title": "Apple iPhone 16e e-Sim 5G 128GB Unlocked iOS Smartphone All Colors Pristine A+++ Ex Display (Only In Black) - Sold by Mobile Deals UK",
-      "url": "https://www.hotukdeals.com/deals/apple-iphone-16e-e-sim-5g-128gb-unlocked-ios-smartphone-all-colors-pristine-a-only-in-black-5056135",
-      "price": 419.99,
-      "merchant": "eBay",
-      "category": "Electronics",
-      "image": "https://images.hotukdeals.com/threads/raw/LGa6r/5056135_1/re/300x300/qt/55/5056135_1.jpg",
-      "posted_at": "2026-12-04T11:00:43+00:00",
-      "temperature": null,
-      "score": 30.66,
-      "reasons": [
-        "You follow apple",
-        "In Electronics"
-      ],
-      "feeds": [
-        "tag/apple"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056123",
-      "title": "Metro Exodus - Gold Edition PC/Steam",
-      "url": "https://www.hotukdeals.com/deals/metro-exodus-gold-edition-pcsteam-5056123",
-      "price": 2.49,
-      "merchant": "Loaded",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/lZCm4/5056123_1/re/300x300/qt/55/5056123_1.jpg",
-      "posted_at": "2026-12-04T10:44:53+00:00",
-      "temperature": null,
-      "score": 30.35,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056115",
-      "title": "WWE 2K26 Standard Edition PS5 Digital Edition",
-      "url": "https://www.hotukdeals.com/deals/wwe-2k26-standard-edition-5056115",
-      "price": 23.09,
-      "merchant": "Playstation Store",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/X7Z6L/5056115_1/re/300x300/qt/55/5056115_1.jpg",
-      "posted_at": "2026-12-04T10:38:14+00:00",
-      "temperature": null,
-      "score": 30.22,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056113",
-      "title": "Kingdom Come: Deliverance II (Royal Edition £17.99) PC/Steam",
-      "url": "https://www.hotukdeals.com/deals/kingdom-come-deliverance-ii-royal-edition-ps1799-pcsteam-5056113",
-      "price": 13.99,
-      "merchant": "Loaded",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/i3laZ/5056113_1/re/300x300/qt/55/5056113_1.jpg",
-      "posted_at": "2026-12-04T10:34:41+00:00",
-      "temperature": null,
-      "score": 30.15,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056089",
-      "title": "Valor Mortis (PS5)",
-      "url": "https://www.hotukdeals.com/deals/valor-mortis-ps5-5056089",
-      "price": 23.95,
-      "merchant": "The Game Collection",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/knEfW/5056089_1/re/300x300/qt/55/5056089_1.jpg",
-      "posted_at": "2026-12-04T09:57:35+00:00",
-      "temperature": null,
-      "score": 29.44,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056071",
-      "title": "Apple iPad Mini 2024 128GB 8.3\" Wi-Fi Tablet ( Very limited stock / collection only / 4 colors )",
-      "url": "https://www.hotukdeals.com/deals/apple-ipad-mini-2024-128gb-83-wi-fi-tablet-very-limited-stock-collection-only-4-colors-5056071",
-      "price": 399.0,
-      "merchant": "Argos",
-      "category": "Electronics",
-      "image": "https://images.hotukdeals.com/threads/raw/qOfmT/5056071_1/re/300x300/qt/55/5056071_1.jpg",
-      "posted_at": "2026-12-04T09:29:07+00:00",
-      "temperature": null,
-      "score": 28.91,
-      "reasons": [
-        "You follow apple",
-        "In Electronics"
-      ],
-      "feeds": [
-        "tag/apple"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056068",
-      "title": "Acer Nitro Blaze 7 PC Gaming Handheld – Ryzen 7 8840HS (8-core Zen 4 / 780M), 16GB, 1TB, 7\" 144Hz w/code - next day delivered",
-      "url": "https://www.hotukdeals.com/deals/acer-nitro-blaze-7-handheld-gaming-pc-ryzen-7-8840hs-8-core-zen-4-780m-16gb-1tb-7-144hz-wcode-next-day-delivered-5056068",
-      "price": 399.99,
-      "merchant": "Acer",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/S23KP/5056068_1/re/300x300/qt/55/5056068_1.jpg",
-      "posted_at": "2026-12-04T09:27:30+00:00",
-      "temperature": null,
-      "score": 28.88,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056066",
-      "title": "Mafia: Trilogy – Xbox X|S / Xbox One",
-      "url": "https://www.hotukdeals.com/deals/mafia-trilogy-xbox-xs-xbox-one-5056066",
-      "price": 10.0,
-      "merchant": "Xbox",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/cSKv9/5056066_1/re/300x300/qt/55/5056066_1.jpg",
-      "posted_at": "2026-12-04T09:17:54+00:00",
-      "temperature": null,
-      "score": 28.7,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056064",
-      "title": "Alan Wake - Steam/PC",
-      "url": "https://www.hotukdeals.com/deals/alan-wake-steampc-5056064",
-      "price": 1.79,
-      "merchant": "Steam",
-      "category": "Gaming",
-      "image": "https://images.hotukdeals.com/threads/raw/BNW06/5056064_1/re/300x300/qt/55/5056064_1.jpg",
-      "posted_at": "2026-12-04T09:14:35+00:00",
-      "temperature": null,
-      "score": 28.64,
-      "reasons": [
-        "You follow gaming",
-        "In Gaming"
-      ],
-      "feeds": [
-        "tag/gaming"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5055996",
-      "title": "Apple iPhone 18 Pro 256GB, Burgundy, Like New, 24 months warranty with £10 Top-up",
-      "url": "https://www.hotukdeals.com/deals/apple-iphone-18-pro-256gb-burgundy-like-new-24-months-warranty-5055996",
-      "price": 1059.0,
-      "merchant": "giffgaff",
-      "category": "Electronics",
-      "image": "https://images.hotukdeals.com/threads/raw/UBvvo/5055996_1/re/300x300/qt/55/5055996_1.jpg",
-      "posted_at": "2026-12-04T07:38:20+00:00",
-      "temperature": null,
-      "score": 26.92,
-      "reasons": [
-        "You follow apple",
-        "In Electronics"
-      ],
-      "feeds": [
-        "tag/apple"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056274",
-      "title": "5 x KTC Chick Peas 400g - (£1.84 / £1.68 max S&S)",
-      "url": "https://www.hotukdeals.com/deals/5-x-ktc-chick-peas-400g-ps184-ps168-max-ss-5056274",
-      "price": 1.84,
-      "merchant": "Amazon",
-      "category": "Groceries",
-      "image": "https://images.hotukdeals.com/threads/raw/5MFkg/5056274_1/re/300x300/qt/55/5056274_1.jpg",
-      "posted_at": "2026-12-04T17:29:42+00:00",
-      "temperature": 154,
-      "score": 25.86,
-      "reasons": [
-        "Hot: 154°"
-      ],
-      "feeds": [
-        "hot"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056365",
-      "title": "8 for £10 Mix & Match on Frozen Party Food (Online)",
-      "url": "https://www.hotukdeals.com/deals/8-for-ps10-mix-match-on-frozen-party-food-online-5056365",
-      "price": 10.0,
-      "merchant": "Iceland",
-      "category": "Groceries",
-      "image": "https://images.hotukdeals.com/threads/raw/w5Inf/5056365_1/re/300x300/qt/55/5056365_1.jpg",
-      "posted_at": "2026-12-04T17:02:35+00:00",
-      "temperature": 168,
-      "score": 25.85,
-      "reasons": [
-        "Hot: 168°"
-      ],
-      "feeds": [
-        "hot"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056101",
-      "title": "Free Portion of Domino's Cookies with code - Selected Accounts",
-      "url": "https://www.hotukdeals.com/vouchers/free-cookies-5056101",
-      "price": null,
-      "merchant": "Dominos",
-      "category": "Services & Contracts",
-      "image": "https://images.hotukdeals.com/merchants/raw/avatar/7030_5/re/352x352/qt/60/7030_5.jpg",
-      "posted_at": "2026-12-04T16:41:15+00:00",
-      "temperature": 180,
-      "score": 25.84,
-      "reasons": [
-        "Hot: 180°"
-      ],
-      "feeds": [
-        "hot"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056341",
-      "title": "Tesco Finest Tortilla Chips - Chilli Salsa Roja 150g - Clubcard Price",
-      "url": "https://www.hotukdeals.com/deals/tesco-finest-tortilla-chips-chilli-salsa-roja-150g-5056341",
-      "price": 1.0,
-      "merchant": "Tesco",
-      "category": "Groceries",
-      "image": "https://images.hotukdeals.com/threads/raw/KFupK/5056341_1/re/300x300/qt/55/5056341_1.jpg",
-      "posted_at": "2026-12-04T17:10:06+00:00",
-      "temperature": 159,
-      "score": 25.69,
-      "reasons": [
-        "Hot: 159°"
-      ],
-      "feeds": [
-        "hot"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5055950",
-      "title": "Baileys Advent Calender 24 Milk Chocolates with a Hint of Baileys 90g",
-      "url": "https://www.hotukdeals.com/deals/baileys-24-milk-chocolates-with-a-hint-of-baileys-90g-5055950",
-      "price": 1.0,
-      "merchant": "Iceland",
-      "category": "Home & Living",
-      "image": "https://images.hotukdeals.com/threads/raw/mhPCi/5055950_1/re/300x300/qt/55/5055950_1.jpg",
-      "posted_at": "2026-12-04T17:48:11+00:00",
+      "category": "Health & Beauty",
+      "image": "https://images.hotukdeals.com/threads/raw/KPmjo/5056302_1/re/300x300/qt/55/5056302_1.jpg",
+      "posted_at": "2026-12-04T23:58:06+00:00",
       "temperature": 134,
-      "score": 25.45,
+      "score": 24.64,
       "reasons": [
         "Hot: 134°"
       ],
@@ -1084,73 +1194,16 @@
       "watchlist_item": ""
     },
     {
-      "id": "5056088",
-      "title": "Natures Nest Duvet Cover and Pillowcase Set -Single/Double £8/King £9.60/Super King £11.20. Free C&C",
-      "url": "https://www.hotukdeals.com/deals/natures-nest-duvet-cover-and-pillowcase-set-single-ps640-super-king-ps1120-5056088",
-      "price": 6.4,
-      "merchant": "Dunelm",
-      "category": "Home & Living",
-      "image": "https://images.hotukdeals.com/threads/raw/2t1c3/5056088_1/re/300x300/qt/55/5056088_1.jpg",
-      "posted_at": "2026-12-04T15:44:38+00:00",
-      "temperature": 191,
-      "score": 25.2,
-      "reasons": [
-        "Hot: 191°"
-      ],
-      "feeds": [
-        "hot"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056271",
-      "title": "Pringles Hot Kickin' Sour Cream / Hot Smoky BBQ Ribs - 160g - In-store Heaton Moor, Stockport",
-      "url": "https://www.hotukdeals.com/deals/pringles-hot-kickin-sour-cream-smoky-bbq-ribs-160g-56p-at-co-op-heaton-moor-stockport-5056271",
-      "price": 0.56,
-      "merchant": "Co-op",
-      "category": "Groceries",
-      "image": "https://images.hotukdeals.com/threads/raw/sbeSi/5056271_1/re/300x300/qt/55/5056271_1.jpg",
-      "posted_at": "2026-12-04T15:30:07+00:00",
-      "temperature": 193,
-      "score": 25.01,
-      "reasons": [
-        "Hot: 193°"
-      ],
-      "feeds": [
-        "hot"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056321",
-      "title": "Iron Flash Insulated Water Bottle 950 ML - Sold by FourCity Brands / FBA",
-      "url": "https://www.hotukdeals.com/deals/iron-flash-insulated-water-bottle-950-ml-5056321",
-      "price": 6.99,
-      "merchant": "Amazon",
-      "category": "Sports & Outdoors",
-      "image": "https://images.hotukdeals.com/threads/raw/xG2Pr/5056321_1/re/300x300/qt/55/5056321_1.jpg",
-      "posted_at": "2026-12-04T17:38:25+00:00",
-      "temperature": 118,
-      "score": 24.64,
-      "reasons": [
-        "Hot: 118°"
-      ],
-      "feeds": [
-        "hot"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056266",
-      "title": "£2 off £2.01 existing customers / £4 off £4.01 new customers - UK train spend w/ code",
-      "url": "https://www.hotukdeals.com/vouchers/ps2-off-ps201-existing-customers-ps4-off-ps401-new-customers-uk-train-spend-w-code-5056266",
-      "price": 2.0,
-      "merchant": "Trainpal",
-      "category": "Travel",
-      "image": "https://images.hotukdeals.com/merchants/raw/avatar/49268_1/re/352x352/qt/60/49268_1.jpg",
-      "posted_at": "2026-12-04T17:25:21+00:00",
+      "id": "5056469",
+      "title": "WORKPRO 43PC Stack Boxes Tool Set free c&c",
+      "url": "https://www.hotukdeals.com/deals/workpro-43pc-stack-boxes-tool-set-free-cc-5056469",
+      "price": 20.0,
+      "merchant": "Halfords",
+      "category": "Garden & Do It Yourself",
+      "image": "https://images.hotukdeals.com/threads/raw/ZtIsA/5056469_1/re/300x300/qt/55/5056469_1.jpg",
+      "posted_at": "2026-12-05T00:28:34+00:00",
       "temperature": 121,
-      "score": 24.56,
+      "score": 24.61,
       "reasons": [
         "Hot: 121°"
       ],
@@ -1160,56 +1213,18 @@
       "watchlist_item": ""
     },
     {
-      "id": "5055559",
-      "title": "Extra 25% Off Favorina Christmas Range with Lidl plus app e.g Spiced Biscuits",
-      "url": "https://www.hotukdeals.com/deals/25-off-favorina-christmas-range-with-lidlplus-eg-spiced-biscuits-ps187-5055559",
-      "price": 1.87,
-      "merchant": "Lidl",
-      "category": "Groceries",
-      "image": "https://images.hotukdeals.com/threads/raw/prqud/5055559_1/re/300x300/qt/55/5055559_1.jpg",
-      "posted_at": "2026-12-04T16:57:46+00:00",
-      "temperature": 131,
+      "id": "5056466",
+      "title": "£20 off £50 Spend at Tesco Via Deliveroo - With Code",
+      "url": "https://www.hotukdeals.com/vouchers/ps20-off-ps50-spend-on-deliveroo-at-tesco-5056466",
+      "price": 20.0,
+      "merchant": "Deliveroo",
+      "category": "Services & Contracts",
+      "image": "https://images.hotukdeals.com/merchants/raw/avatar/45144_4/re/352x352/qt/60/45144_4.jpg",
+      "posted_at": "2026-12-05T00:05:48+00:00",
+      "temperature": 128,
       "score": 24.53,
       "reasons": [
-        "Hot: 131°"
-      ],
-      "feeds": [
-        "hot"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5055846",
-      "title": "Beldray Anti-Bac Toilet Seat, D-Shaped, Soft Close - Quick-release, White - w/code & auto discount at checkout - Sold By Home Of Brands",
-      "url": "https://www.hotukdeals.com/deals/beldray-anti-bac-toilet-seat-d-shaped-soft-close-quick-release-white-wcode-auto-discount-at-checkout-sold-by-home-of-brands-5055846",
-      "price": 10.12,
-      "merchant": "eBay",
-      "category": "Garden & Do It Yourself",
-      "image": "https://images.hotukdeals.com/threads/raw/AUChi/5055846_1/re/300x300/qt/55/5055846_1.jpg",
-      "posted_at": "2026-12-04T16:32:32+00:00",
-      "temperature": 141,
-      "score": 24.49,
-      "reasons": [
-        "Hot: 141°"
-      ],
-      "feeds": [
-        "hot"
-      ],
-      "watchlist_item": ""
-    },
-    {
-      "id": "5056092",
-      "title": "On Running Womens Cloudcore 1 Running Shoes Trainers (Iron/Lavender) - Sizes 3 to 8.5",
-      "url": "https://www.hotukdeals.com/deals/on-running-womens-cloudcore-1-running-shoes-trainers-ironlavender-sizes-3-to-85-5056092",
-      "price": 54.99,
-      "merchant": "SportPursuit",
-      "category": "Sports & Outdoors",
-      "image": "https://images.hotukdeals.com/threads/raw/nc6i7/5056092_1/re/300x300/qt/55/5056092_1.jpg",
-      "posted_at": "2026-12-04T17:38:59+00:00",
-      "temperature": 112,
-      "score": 24.38,
-      "reasons": [
-        "Hot: 112°"
+        "Hot: 128°"
       ],
       "feeds": [
         "hot"
