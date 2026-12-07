@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-06T15:57:22+00:00",
+  "checked_at": "2026-12-07T20:12:42+00:00",
   "items": {
     "airpods-pro-3": {
       "name": "Apple AirPods Pro 3",
       "target_price": 160.0,
-      "checked_at": "2026-12-06T15:57:22+00:00",
+      "checked_at": "2026-12-07T20:12:42+00:00",
       "best": {
         "item_id": "airpods-pro-3",
         "source": "PriceSpy",
@@ -33,7 +33,7 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-05T15:55:46+00:00",
+      "previous_checked_at": "2026-12-06T15:57:22+00:00",
       "offers": [
         {
           "item_id": "airpods-pro-3",
@@ -47,20 +47,6 @@
           "currency": "GBP",
           "kind": "price",
           "posted_at": "",
-          "trust": "unverified"
-        },
-        {
-          "item_id": "airpods-pro-3",
-          "source": "HotUKDeals",
-          "price": 184.0,
-          "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-5056544",
-          "seller": "EE Tech &amp; Gaming",
-          "title": "Apple AirPods Pro 3",
-          "in_stock": null,
-          "condition": "new",
-          "currency": "GBP",
-          "kind": "deal",
-          "posted_at": "2026-12-04T22:01:24+00:00",
           "trust": "unverified"
         },
         {
@@ -118,7 +104,7 @@
     "airpods-4-anc": {
       "name": "Apple AirPods 4 with Active Noise Cancellation",
       "target_price": 100.0,
-      "checked_at": "2026-12-06T15:57:22+00:00",
+      "checked_at": "2026-12-07T20:12:42+00:00",
       "best": {
         "item_id": "airpods-4-anc",
         "source": "PriceSpy",
@@ -138,7 +124,7 @@
         "source": "PriceSpy",
         "price": 107.49,
         "url": "https://pricespy.co.uk/product.php?p=13854647",
-        "seller": "cheapest of 7 shops",
+        "seller": "cheapest of 6 shops",
         "title": "Apple AirPods 4 Active Noise Cancellation Wireless In-ear - White",
         "in_stock": true,
         "condition": "new",
@@ -147,7 +133,7 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-05T15:55:46+00:00",
+      "previous_checked_at": "2026-12-06T15:57:22+00:00",
       "offers": [
         {
           "item_id": "airpods-4-anc",
