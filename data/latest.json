@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-07T20:12:42+00:00",
+  "checked_at": "2026-12-08T19:03:17+00:00",
   "items": {
     "airpods-pro-3": {
       "name": "Apple AirPods Pro 3",
       "target_price": 160.0,
-      "checked_at": "2026-12-07T20:12:42+00:00",
+      "checked_at": "2026-12-08T19:03:17+00:00",
       "best": {
         "item_id": "airpods-pro-3",
         "source": "PriceSpy",
@@ -33,7 +33,7 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-06T15:57:22+00:00",
+      "previous_checked_at": "2026-12-07T20:12:42+00:00",
       "offers": [
         {
           "item_id": "airpods-pro-3",
@@ -48,20 +48,6 @@
           "kind": "price",
           "posted_at": "",
           "trust": "unverified"
-        },
-        {
-          "item_id": "airpods-pro-3",
-          "source": "HotUKDeals",
-          "price": 185.98,
-          "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-wireless-earbuds-active-noise-cancellation-usbc-charging-discount-at-checkout-5057304",
-          "seller": "Amazon",
-          "title": "Apple AirPods Pro 3 Wireless Earbuds, Active Noise Cancellation, USB‑C Charging, Discount at Checkout",
-          "in_stock": null,
-          "condition": "new",
-          "currency": "GBP",
-          "kind": "deal",
-          "posted_at": "2026-12-06T09:32:21+00:00",
-          "trust": "trusted"
         },
         {
           "item_id": "airpods-pro-3",
@@ -104,7 +90,7 @@
     "airpods-4-anc": {
       "name": "Apple AirPods 4 with Active Noise Cancellation",
       "target_price": 100.0,
-      "checked_at": "2026-12-07T20:12:42+00:00",
+      "checked_at": "2026-12-08T19:03:17+00:00",
       "best": {
         "item_id": "airpods-4-anc",
         "source": "PriceSpy",
@@ -133,7 +119,7 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-06T15:57:22+00:00",
+      "previous_checked_at": "2026-12-07T20:12:42+00:00",
       "offers": [
         {
           "item_id": "airpods-4-anc",
