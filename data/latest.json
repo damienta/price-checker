@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-08T19:03:17+00:00",
+  "checked_at": "2026-12-09T21:42:49+00:00",
   "items": {
     "airpods-pro-3": {
       "name": "Apple AirPods Pro 3",
       "target_price": 160.0,
-      "checked_at": "2026-12-08T19:03:17+00:00",
+      "checked_at": "2026-12-09T21:42:49+00:00",
       "best": {
         "item_id": "airpods-pro-3",
         "source": "PriceSpy",
-        "price": 176.99,
+        "price": 175.0,
         "url": "https://pricespy.co.uk/product.php?p=15415649",
         "seller": "cheapest of 12 shops",
         "title": "Apple AirPods Pro 3 2025 - White",
@@ -33,12 +33,12 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-07T20:12:42+00:00",
+      "previous_checked_at": "2026-12-08T19:03:17+00:00",
       "offers": [
         {
           "item_id": "airpods-pro-3",
           "source": "PriceSpy",
-          "price": 176.99,
+          "price": 175.0,
           "url": "https://pricespy.co.uk/product.php?p=15415649",
           "seller": "cheapest of 12 shops",
           "title": "Apple AirPods Pro 3 2025 - White",
@@ -48,6 +48,34 @@
           "kind": "price",
           "posted_at": "",
           "trust": "unverified"
+        },
+        {
+          "item_id": "airpods-pro-3",
+          "source": "HotUKDeals",
+          "price": 175.0,
+          "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-wireless-earbuds-active-noise-cancellation-live-translation-5059848?utm_source=rss&utm_medium=rss&utm_campaign=group-airpods-pro&utm_content=apple-airpods-pro-3-wireless-earbuds-active-noise-cancellation-live-translation-5059848",
+          "seller": "Amazon",
+          "title": "Apple AirPods Pro 3 Wireless Earbuds, Active Noise Cancellation, Live Translation",
+          "in_stock": null,
+          "condition": "new",
+          "currency": "GBP",
+          "kind": "deal",
+          "posted_at": "2026-12-09T07:13:11+00:00",
+          "trust": "trusted"
+        },
+        {
+          "item_id": "airpods-pro-3",
+          "source": "HotUKDeals",
+          "price": 175.0,
+          "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-wireless-earbuds-active-noise-cancellation-live-translation-5059848?utm_source=rss&utm_medium=rss&utm_campaign=group-apple-airpods&utm_content=apple-airpods-pro-3-wireless-earbuds-active-noise-cancellation-live-translation-5059848",
+          "seller": "Amazon",
+          "title": "Apple AirPods Pro 3 Wireless Earbuds, Active Noise Cancellation, Live Translation",
+          "in_stock": null,
+          "condition": "new",
+          "currency": "GBP",
+          "kind": "deal",
+          "posted_at": "2026-12-09T07:13:11+00:00",
+          "trust": "trusted"
         },
         {
           "item_id": "airpods-pro-3",
@@ -90,7 +118,7 @@
     "airpods-4-anc": {
       "name": "Apple AirPods 4 with Active Noise Cancellation",
       "target_price": 100.0,
-      "checked_at": "2026-12-08T19:03:17+00:00",
+      "checked_at": "2026-12-09T21:42:49+00:00",
       "best": {
         "item_id": "airpods-4-anc",
         "source": "PriceSpy",
@@ -119,7 +147,7 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-07T20:12:42+00:00",
+      "previous_checked_at": "2026-12-08T19:03:17+00:00",
       "offers": [
         {
           "item_id": "airpods-4-anc",
