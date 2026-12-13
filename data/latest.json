@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-12T22:42:53+00:00",
+  "checked_at": "2026-12-13T22:15:11+00:00",
   "items": {
     "airpods-pro-3": {
       "name": "Apple AirPods Pro 3",
       "target_price": 160.0,
-      "checked_at": "2026-12-12T22:42:53+00:00",
+      "checked_at": "2026-12-13T22:15:11+00:00",
       "best": {
         "item_id": "airpods-pro-3",
         "source": "HotUKDeals",
@@ -23,17 +23,17 @@
         "item_id": "airpods-pro-3",
         "source": "HotUKDeals",
         "price": 170.1,
-        "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-wcode-5062390?utm_source=rss&utm_medium=rss&utm_campaign=group-airpods-pro&utm_content=apple-airpods-pro-3-wcode-5062390",
-        "seller": "Very",
-        "title": "Apple AirPods Pro 3 - w/code",
+        "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-w-ps490-voucher-at-checkout-5062790?utm_source=rss&utm_medium=rss&utm_campaign=group-airpods-pro&utm_content=apple-airpods-pro-3-w-ps490-voucher-at-checkout-5062790",
+        "seller": "Amazon",
+        "title": "Apple AirPods Pro 3 Wireless Earbuds, Active Noise Cancellation - w/Voucher",
         "in_stock": null,
         "condition": "new",
         "currency": "GBP",
         "kind": "deal",
-        "posted_at": "2026-12-11T16:44:34+00:00",
+        "posted_at": "2026-12-12T08:11:55+00:00",
         "trust": "trusted"
       },
-      "previous_checked_at": "2026-12-11T23:55:52+00:00",
+      "previous_checked_at": "2026-12-12T22:42:53+00:00",
       "offers": [
         {
           "item_id": "airpods-pro-3",
@@ -53,20 +53,6 @@
           "item_id": "airpods-pro-3",
           "source": "HotUKDeals",
           "price": 170.1,
-          "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-wcode-5062390?utm_source=rss&utm_medium=rss&utm_campaign=group-airpods-pro&utm_content=apple-airpods-pro-3-wcode-5062390",
-          "seller": "Very",
-          "title": "Apple AirPods Pro 3 - w/code",
-          "in_stock": null,
-          "condition": "new",
-          "currency": "GBP",
-          "kind": "deal",
-          "posted_at": "2026-12-11T16:44:34+00:00",
-          "trust": "trusted"
-        },
-        {
-          "item_id": "airpods-pro-3",
-          "source": "HotUKDeals",
-          "price": 170.1,
           "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-w-ps490-voucher-at-checkout-5062790?utm_source=rss&utm_medium=rss&utm_campaign=group-apple-airpods&utm_content=apple-airpods-pro-3-w-ps490-voucher-at-checkout-5062790",
           "seller": "Amazon",
           "title": "Apple AirPods Pro 3 Wireless Earbuds, Active Noise Cancellation - w/Voucher",
@@ -75,20 +61,6 @@
           "currency": "GBP",
           "kind": "deal",
           "posted_at": "2026-12-12T08:11:55+00:00",
-          "trust": "trusted"
-        },
-        {
-          "item_id": "airpods-pro-3",
-          "source": "HotUKDeals",
-          "price": 170.1,
-          "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-wcode-5062390?utm_source=rss&utm_medium=rss&utm_campaign=group-apple-airpods&utm_content=apple-airpods-pro-3-wcode-5062390",
-          "seller": "Very",
-          "title": "Apple AirPods Pro 3 - w/code",
-          "in_stock": null,
-          "condition": "new",
-          "currency": "GBP",
-          "kind": "deal",
-          "posted_at": "2026-12-11T16:44:34+00:00",
           "trust": "trusted"
         },
         {
@@ -146,7 +118,7 @@
     "airpods-4-anc": {
       "name": "Apple AirPods 4 with Active Noise Cancellation",
       "target_price": 100.0,
-      "checked_at": "2026-12-12T22:42:53+00:00",
+      "checked_at": "2026-12-13T22:15:11+00:00",
       "best": {
         "item_id": "airpods-4-anc",
         "source": "PriceSpy",
@@ -175,7 +147,7 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-11T23:55:52+00:00",
+      "previous_checked_at": "2026-12-12T22:42:53+00:00",
       "offers": [
         {
           "item_id": "airpods-4-anc",
