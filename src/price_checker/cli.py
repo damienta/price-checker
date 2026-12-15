@@ -9,7 +9,7 @@ import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from price_checker import discord, schedule, store
+from price_checker import alerts, commands, discord, settings, store
 from price_checker.checker import run_check
 from price_checker.digest import build_digest
 from price_checker.feed import build_feed, load_interests
@@ -134,37 +134,61 @@ def cmd_probe(args: argparse.Namespace) -> int:
     return 0
 
 
-def _webhook() -> str | None:
-    url = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
-    if not url:
-        # A warning, not a failure: the check itself worked, there's just nowhere to send it.
-        # In GitHub Actions the ::warning:: prefix shows it on the run's summary page.
-        prefix = "::warning::" if os.environ.get("GITHUB_ACTIONS") else ""
-        print(f"{prefix}DISCORD_WEBHOOK_URL is not set, so nothing was sent to Discord. "
-              "Add it under Settings > Secrets and variables > Actions.", file=sys.stderr)
-    return url or None
+def _findings(args: argparse.Namespace, now: datetime) -> list:
+    base = store.data_dir()
+    paths = [Path(p) for p in args.findings] if args.findings else [base / "claude_findings.json"]
+    return load_findings(paths, now)
 
 
 def cmd_digest(args: argparse.Namespace) -> int:
+    """A summary of every item. Not sent on a schedule any more; alerts are (see `alert`)."""
     now = datetime.now(timezone.utc)
-    base = store.data_dir()
-    paths = [Path(p) for p in args.findings] if args.findings else [base / "claude_findings.json"]
     message = build_digest(
-        store.load_watchlist(),
-        store.load_latest(),
-        store.load_history(),
-        load_findings(paths, now),
-        now,
+        store.load_watchlist(), store.load_latest(), store.load_history(), _findings(args, now), now
     )
     print(message)
     if args.post:
-        webhook = _webhook()
-        if webhook:
-            discord.post(webhook, message)
-            print("\nPosted to Discord.")
-        # Recorded either way, so the later scheduled runs today don't check and fail again.
-        schedule.record_posted(base / "digest_state.json", now)
+        discord.send(message)
     return 0
+
+
+def cmd_alert(args: argparse.Namespace) -> int:
+    """After a check: post anything worth knowing, and nothing otherwise."""
+    now = datetime.now(timezone.utc)
+    base = store.data_dir()
+    lines, state = alerts.build_alerts(
+        store.load_watchlist(),
+        store.load_latest(),
+        alerts.load_state(base),
+        now,
+        history=store.load_history(),
+        findings=_findings(args, now),
+    )
+    alerts.save_state(base, state)
+    if not lines:
+        print("Nothing worth an alert.")
+        return 0
+    message = alerts.format_message(lines)
+    print(message)
+    if not args.post:
+        return 0
+    if not settings.notifications_on(settings.load(base), now):
+        print("\nAlerts are paused (/stop), so this wasn't sent.")
+        return 0
+    if discord.send(message):
+        print("\nPosted to Discord.")
+    return 0
+
+
+def cmd_discord_command(args: argparse.Namespace) -> int:
+    """Run a slash command passed by the bot as JSON in DISCORD_COMMAND, and reply in Discord."""
+    payload = json.loads(os.environ.get("DISCORD_COMMAND", "{}"))
+    command = str(payload.get("command", ""))
+    options = payload.get("options") or {}
+    result = commands.run(command, options, datetime.now(timezone.utc))
+    print(result.text)
+    discord.send(result.text, channel_id=str(payload.get("channel_id") or "") or None)
+    return 0 if result.ok else 1
 
 
 def cmd_feed(args: argparse.Namespace) -> int:
@@ -205,19 +229,8 @@ def cmd_remove_from_issue(args: argparse.Namespace) -> int:
     return 0 if item else 1
 
 
-def cmd_due(args: argparse.Namespace) -> int:
-    """Print "true" or "false" for the workflow's gate step, and why on stderr."""
-    now = datetime.now(timezone.utc)
-    due, reason = schedule.is_due(now, schedule.last_posted(store.data_dir() / "digest_state.json"))
-    print("true" if due else "false")
-    print(reason, file=sys.stderr)
-    return 0
-
-
 def cmd_notify(args: argparse.Namespace) -> int:
-    webhook = _webhook()
-    if webhook:
-        discord.post(webhook, args.message)
+    discord.send(args.message)
     return 0
 
 
@@ -254,18 +267,28 @@ def build_parser() -> argparse.ArgumentParser:
     probe.add_argument("url")
     probe.set_defaults(func=cmd_probe)
 
-    digest = sub.add_parser("digest", help="build the morning message from the latest check")
-    digest.add_argument("--post", action="store_true", help="send it to DISCORD_WEBHOOK_URL")
+    digest = sub.add_parser("digest", help="a summary of every item from the latest check")
+    digest.add_argument("--post", action="store_true", help="send it to Discord")
     digest.add_argument(
         "--findings", action="append", help="Claude findings file(s); the newest is used (repeatable)"
     )
     digest.set_defaults(func=cmd_digest)
 
+    alert = sub.add_parser("alert", help="post alerts for anything that changed since the last check")
+    alert.add_argument("--post", action="store_true", help="send them to Discord (unless paused)")
+    alert.add_argument(
+        "--findings", action="append", help="Claude findings file(s); the newest is used (repeatable)"
+    )
+    alert.set_defaults(func=cmd_alert)
+
+    sub.add_parser(
+        "discord-command", help="run the slash command in DISCORD_COMMAND (used by the bot's workflow)"
+    ).set_defaults(func=cmd_discord_command)
+
     notify = sub.add_parser("notify", help="send a one-off message to Discord")
     notify.add_argument("message")
     notify.set_defaults(func=cmd_notify)
 
-    sub.add_parser("due", help="whether today's digest still needs posting").set_defaults(func=cmd_due)
 
     from_issue = sub.add_parser("add-from-issue", help="add an item from the GitHub issue in ISSUE_BODY")
     from_issue.add_argument("--reply", default="issue-reply.md", help="where to write the issue comment")

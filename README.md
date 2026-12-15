@@ -1,27 +1,31 @@
 # price-checker
 
-A personal UK price tracker. Tell Claude what you want ("track the Sony WH-1000XM5, alert me
-under £250"), and every morning at 8am a digest lands in Discord with the best price found
-across UK shops, price comparison sites and deal communities.
+A personal UK price tracker, run from Discord. `/add` a link and it checks UK shops, price
+comparison sites and deal communities every 3 hours. It only messages you when something
+changes: an item hits your target, drops £10 or 5%, or gets a new deal.
 
 It runs for free on GitHub Actions. There is no server and no database: the watchlist and price
-history are JSON and CSV files in [`data/`](data/), committed by the morning run.
+history are JSON and CSV files in [`data/`](data/), committed by each check. The bot is a
+free Cloudflare Worker ([`bot/`](bot/)).
 
 **Website:** <https://damienta.github.io/price-checker/> shows today's prices, price history
 and a **For you** feed of HotUKDeals deals ranked by what you follow (`web/`, React + Vite).
 
 ```
- you → Claude Code ──► data/watchlist.json
-                              │
- 07:15  Claude routine ───────┤  searches by name (incl. Amazon, Argos), double-checks
-                              │  yesterday's prices, adds new readable links
-                              ▼
- 08:00+ GitHub Action ──► check every source ──► data/latest.json, data/history.csv
-                              │
-                              └──► Discord webhook: one morning digest
+ you in Discord ── /add /remove /target /stop /start /check ──► Cloudflare Worker (bot/)
+                                                                     │ checks it's you
+          /prices /status answered straight from data/ ◄─────────────┤
+                                                                     ▼
+                                             GitHub Action "Discord command" ──► data/
+                                                                     │
+                                                                     └──► reply in Discord
 
+ every 3h  GitHub Action ──► check every source ──► data/latest.json, data/history.csv
+                                  │
+                                  └──► alert in Discord, only if something changed
+
+ 07:15     Claude routine ──► searches by name (incl. Amazon, Argos), finds cheaper prices
  every 3h  GitHub Action ──► HotUKDeals feeds ──► data/feed.json   (For you)
-
  website (GitHub Pages) ◄── reads data/*.json straight from the repo
 ```
 
@@ -58,26 +62,28 @@ The script uses an honest user agent (`price-checker/0.1`), waits between reques
 site, and obeys robots.txt, including wildcard rules. That's why it reads PriceRunner product
 pages but not its search results, and HotUKDeals feeds but not its search.
 
-## Morning message
+## Alerts
+
+Only when something changed since the last check:
 
 ```
-☀️ Price check · Mon 26 Oct
-
-🔥 Below target
-Sony WH-1000XM5: £229.00 at Currys · target £250.00 · ↓£40.00 · ✅ 3 sources agree · lowest in 30 days
-
-📉 Cheaper than last check
-Air fryer: £79.00 at AO · target £60.00 · ↓£10.00
-
-🆕 New deals posted
-Air fryer: £74.99 at Argos · Ninja AF101 with code ...
-
-🔍 Claude
-Air fryer: £55.00 at Amazon · Prime only
-
-⚠️ Couldn't check
-TV: John Lewis: blocked by site (HTTP 403)
+🔔 Price alert
+🔥 AirPods 4 ANC hit your target: £99.00 at Argos · was £107.49 · target £100.00 · lowest in 30 days
+📉 Sony WH-1000XM5 dropped to £229.00 at Currys · was £249.00 · target £220.00
+🆕 Air fryer deal: £74.99 at Argos · Ninja AF101 with code ...
 ```
+
+## Discord commands
+
+| Command | Does |
+|---|---|
+| `/add url:<link> [target:<£>] [name:<text>]` | Track a product; replies with today's best price |
+| `/remove item:<name>` | Stop tracking (autocompletes) |
+| `/target item:<name> price:<£>` | Change a target |
+| `/stop [for:1 day…2 weeks]` / `/start` | Pause and resume alerts; checks keep running |
+| `/prices` | Best price for everything, instantly |
+| `/status` | Alerts on or off, last check, anything broken |
+| `/check` | Check everything now |
 
 ## Commands
 
@@ -87,15 +93,17 @@ uv run price-checker add "Sony WH-1000XM5" --target 250 --url https://pricespy.c
 uv run price-checker probe https://www.currys.co.uk/products/...   # can the script read this page?
 uv run price-checker check            # check everything now
 uv run price-checker list             # latest prices
-uv run price-checker digest           # print the morning message (--post sends it)
+uv run price-checker alert            # what would be alerted now (--post sends it)
+uv run price-checker digest           # summary of every item
 uv run price-checker feed             # rebuild the For you feed
 uv run pytest -q
 
 cd web && npm install && npm run dev  # website on localhost, reading your local data/
+cd bot && npm test                    # the Discord bot's tests
 ```
 
 Setup: **[docs/SETUP.md](docs/SETUP.md)**. The Claude routine: [docs/claude-routine.md](docs/claude-routine.md).
 Why it's built this way: [docs/adr/](docs/adr/README.md).
 
-> This repo is public, so the watchlist and price history are public too. Secrets (Discord
-> webhook, API keys) live only in GitHub Actions secrets.
+> This repo is public, so the watchlist and price history are public too. Secrets (the Discord
+> bot token, GitHub token, API keys) live only in GitHub Actions and Cloudflare secrets.

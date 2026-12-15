@@ -1,6 +1,6 @@
 # 0003. Run the daily check on GitHub Actions
 
-- **Status:** Accepted
+- **Status:** Accepted. The once-a-day 8am digest is superseded by [0015](0015-alerts-on-change-and-a-discord-bot.md): checks run every 3 hours and post only on change.
 - **Date:** 2026-10-27
 
 ## Context

@@ -30,7 +30,7 @@ export function Hero({ stats }: { stats: HeroStats }) {
       <div className="pointer-events-none absolute inset-0 -z-20 bg-dots [mask-image:radial-gradient(ellipse_at_top,black,transparent_70%)]" />
 
       <div className="container-page">
-        <p className="mb-4 text-sm font-medium tracking-wide text-deal">UK prices · checked every morning</p>
+        <p className="mb-4 text-sm font-medium tracking-wide text-deal">UK prices · checked every 3 hours</p>
         <BlurText
           text="The best price, without the tabs."
           animateBy="words"
@@ -43,8 +43,8 @@ export function Hero({ stats }: { stats: HeroStats }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6, duration: 0.5 }}
         >
-          PriceSpy, PriceRunner, retailers and HotUKDeals, checked at 8am and double-checked by Claude.
-          The result lands in Discord and here.
+          PriceSpy, PriceRunner, retailers and HotUKDeals, checked every few hours. Discord only hears
+          about it when something changes, and you run it with slash commands.
         </motion.p>
         <motion.div
           initial={reduce ? false : { opacity: 0, y: 12 }}

@@ -1,6 +1,6 @@
 # 0004. Send alerts through a Discord webhook
 
-- **Status:** Accepted
+- **Status:** Superseded by [0015](0015-alerts-on-change-and-a-discord-bot.md) (a bot posts alerts and takes commands; the webhook is a fallback)
 - **Date:** 2026-10-27
 
 ## Context

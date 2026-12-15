@@ -7,8 +7,8 @@ users, a database) can be made knowing what each choice was trading off.
 |---|---|---|
 | [0001](0001-record-architecture-decisions.md) | Record architecture decisions | Accepted |
 | [0002](0002-files-in-git-not-a-database.md) | Store state as files in git, not a database | Accepted |
-| [0003](0003-github-actions-for-scheduling.md) | Run the daily check on GitHub Actions | Accepted |
-| [0004](0004-discord-webhook-for-alerts.md) | Send alerts through a Discord webhook | Accepted |
+| [0003](0003-github-actions-for-scheduling.md) | Run the daily check on GitHub Actions | Accepted; daily digest superseded by 0015 |
+| [0004](0004-discord-webhook-for-alerts.md) | Send alerts through a Discord webhook | Superseded by 0015 |
 | [0005](0005-structured-data-over-html-scraping.md) | Read prices from structured data, not page HTML | Accepted |
 | [0006](0006-respect-robots-and-identify-honestly.md) | Respect robots.txt and identify the bot honestly | Accepted |
 | [0007](0007-comparison-sites-as-primary-sources.md) | Use price comparison sites as the main sources | Accepted |
@@ -19,6 +19,7 @@ users, a database) can be made knowing what each choice was trading off.
 | [0012](0012-for-you-feed-from-hotukdeals.md) | A "For you" feed built from HotUKDeals RSS | Accepted |
 | [0013](0013-shop-trust-levels.md) | Name the real shop, and decide which shops to believe | Accepted |
 | [0014](0014-add-items-through-github-issues.md) | Add and remove items from the website through GitHub issues | Accepted |
+| [0015](0015-alerts-on-change-and-a-discord-bot.md) | Alert only on change, and run it from a Discord bot | Accepted |
 
 ## Adding one
 

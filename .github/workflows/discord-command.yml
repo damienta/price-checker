@@ -1,0 +1,50 @@
+name: Discord command
+
+# Started by the bot (bot/, a Cloudflare Worker) when you use /add, /remove, /target, /stop,
+# /start or /check in Discord. The Worker has already checked the command came from you, in
+# your price channel. The reply is posted back to that channel by the bot.
+on:
+  repository_dispatch:
+    types: [discord-command]
+
+permissions:
+  contents: write
+
+env:
+  DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+  DISCORD_CHANNEL_ID: ${{ vars.DISCORD_CHANNEL_ID }}
+  DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+
+jobs:
+  command:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --frozen --no-dev
+
+      - name: Run /${{ github.event.client_payload.command }}
+        env:
+          # Passed as an environment variable, never pasted into the script, so text typed in
+          # Discord can't run as shell commands.
+          DISCORD_COMMAND: ${{ toJSON(github.event.client_payload) }}
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+        run: uv run price-checker discord-command
+
+      - name: Save to the repo
+        if: always()
+        env:
+          COMMAND: ${{ github.event.client_payload.command }}
+        run: scripts/save-data.sh "discord: /${COMMAND}"
+
+      - name: Say it failed
+        if: failure()
+        env:
+          CHANNEL: ${{ github.event.client_payload.channel_id }}
+        run: |
+          uv run python -c "import os, sys; from price_checker import discord; discord.send(sys.argv[1], os.environ.get('CHANNEL') or None)" \
+            "⚠️ That command hit an error: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

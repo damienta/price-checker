@@ -24,7 +24,7 @@ export function Watchlist({
       <div className="container-page">
         <SectionTitle eyebrow="Watchlist" title="Today's best prices" aside={<AddItemButton />} />
         {items.length === 0 ? (
-          <Empty>Nothing tracked yet. Use "Add item", or ask Claude Code in the repo to track something.</Empty>
+          <Empty>Nothing tracked yet. Use /add in Discord, or "Add item" here.</Empty>
         ) : (
           <Reveal className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {items.map((item) => (

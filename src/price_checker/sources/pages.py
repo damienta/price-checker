@@ -106,6 +106,29 @@ def extract_offers(page: str, url: str, item_id: str = "") -> list[Offer]:
     return [o for o in offers if o.currency == "GBP"]
 
 
+_TITLE = re.compile(r"<title[^>]*>(.*?)</title>", re.IGNORECASE | re.DOTALL)
+# Where a page title stops being the product: "AirPods 4 • Price »", "Sony XM5 | Currys".
+_TITLE_END = re.compile(r"\s+(?:[|•»–]|-\s)")
+
+
+def product_name(page: str) -> str:
+    """The product's name from its structured data, Open Graph title or <title>."""
+    for product in _products(_jsonld_blocks(page)):
+        if product.get("name"):
+            return _tidy(str(product["name"]))
+    for tag in _META.findall(page):
+        attrs = {k.lower(): html_lib.unescape(v) for k, _, v in _ATTR.findall(tag)}
+        if (attrs.get("property") or "").lower() == "og:title" and attrs.get("content"):
+            return _tidy(attrs["content"])
+    match = _TITLE.search(page)
+    return _tidy(html_lib.unescape(match.group(1))) if match else ""
+
+
+def _tidy(name: str) -> str:
+    name = " ".join(name.split())
+    return _TITLE_END.split(name, maxsplit=1)[0].strip() or name
+
+
 def _jsonld_blocks(page: str) -> Iterator[Any]:
     for raw in _JSONLD.findall(page):
         raw = raw.strip()

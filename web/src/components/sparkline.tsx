@@ -20,7 +20,7 @@ export function Sparkline({
   if (points.length < 2) {
     return (
       <div className={`flex h-14 items-center text-xs text-muted-foreground ${className ?? ''}`}>
-        A price chart appears after a few daily checks.
+        A price chart appears after a few checks.
       </div>
     )
   }

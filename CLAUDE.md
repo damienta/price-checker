@@ -20,6 +20,15 @@ cd web && npm run dev                  # website, reading the local data/ folder
 shown but never the best price, `trusted` ones are known UK retailers, anything else is labelled
 unverified. When the user says they do or don't trust a shop, edit that file.
 
+Discord: the bot (`bot/`, a Cloudflare Worker) takes slash commands. `/prices` and `/status`
+are answered by the Worker; `/add`, `/remove`, `/target`, `/stop`, `/start` and `/check` start
+`.github/workflows/discord-command.yml`, which runs `price-checker discord-command`
+(`commands.py`). Checks run every 3 hours and `price-checker alert` posts only when something
+changed (`alerts.py`, state in `data/alert_state.json`, mute switch in `data/settings.json`).
+Workflows save with `scripts/save-data.sh`, never `git pull --rebase` (data files conflict).
+If you add a slash command, add it to `bot/src/commands.js` and tell the user to run
+`npm run register` in `bot/`.
+
 Items can also be added and removed from the website: it opens a GitHub issue
 (`.github/ISSUE_TEMPLATE/track.yml` or `untrack.yml`) and `.github/workflows/items.yml` runs
 `price-checker add-from-issue` or `remove-from-issue`.
@@ -27,7 +36,7 @@ Items can also be added and removed from the website: it opens a GitHub issue
 PriceSpy and PriceRunner product pages are read shop by shop (`sources/pricespy.py`,
 `sources/pricerunner.py`). Prefer adding a PriceRunner `/pl/` link: it lists every shop.
 PriceRunner answers GitHub Actions (a data-centre IP) with an empty HTTP 202 bot check,
-so it only works from a home connection; the daily run relies on PriceSpy and shop pages.
+so it only works from a home connection; scheduled checks rely on PriceSpy and shop pages.
 Don't try to get around the bot check.
 
 The website (`web/`, React + Vite + Tailwind) reads `data/*.json` at runtime. If you change a
@@ -54,7 +63,7 @@ The user will name products or paste links in chat. For each one:
    (e.g. `headphones`, `sony`, `air-fryer`). Add one or two with `--tag`.
 5. **Add it**, then `uv run price-checker check --item <id>` and show the user what was found.
 6. Commit `data/watchlist.json` (and the updated `data/latest.json` / `data/history.csv`) with a
-   message like `track: Sony WH-1000XM5 (target £250)` and push to `main`, so the morning run
+   message like `track: Sony WH-1000XM5 (target £250)` and push to `main`, so the next check
    picks it up. Ask before pushing if the user hasn't said to.
 
 Target price: use what the user says. If they don't give one, ask, or suggest the current best

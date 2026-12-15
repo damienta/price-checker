@@ -83,3 +83,27 @@ def test_watchlist_and_interests_rank_first_and_mutes_apply():
     # Older deals sink below fresh ones with the same signals.
     assert ids.index("4") > ids.index("3")
     assert feed["interests"]["tags"] == ["headphones"]
+
+
+def test_same_deal_from_several_feeds_is_one_card_with_a_clean_link():
+    page = rss((7, "Apple AirPods Pro 3", "Electronics", "Amazon", "170.10", FRESH))
+    feeds = {
+        "/rss/hot": page.replace("thing-7<", "thing-7?utm_campaign=hot<"),
+        "/rss/tag/apple": page.replace("thing-7<", "thing-7?utm_campaign=group-apple<"),
+        "/rss/tag/headphones": page.replace("thing-7<", "thing-7?utm_campaign=group-headphones<"),
+    }
+
+    def handler(request):
+        if request.url.path == "/robots.txt":
+            return httpx.Response(404)
+        return httpx.Response(200, text=feeds.get(request.url.path, rss()))
+
+    feed = build_feed(
+        Fetcher(new_client(transport=httpx.MockTransport(handler)), delay=0),
+        {**DEFAULT_INTERESTS, "tags": ["apple", "headphones"]},
+        [],
+        now=NOW,
+    )
+    [deal] = feed["deals"]
+    assert deal["url"] == "https://www.hotukdeals.com/deals/thing-7"
+    assert deal["feeds"] == ["hot", "tag/apple", "tag/headphones"]

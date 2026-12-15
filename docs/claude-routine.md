@@ -1,9 +1,10 @@
 # The Claude routine (the "double check")
 
-The GitHub Action checks the links in the watchlist at 8am. This routine runs a bit earlier,
-at **7:15am UK time**, on your Claude subscription. It searches the web for each item by name
+The GitHub Action checks the links in the watchlist every 3 hours. This routine runs once a
+day, at **7:15am UK time**, on your Claude subscription. It searches the web for each item by name
 (including Amazon and Argos, which block scripts), checks yesterday's prices still hold, and
-writes what it finds to `data/claude_findings.json`. The 8am digest shows these under 🔍 Claude.
+writes what it finds to `data/claude_findings.json`. If it finds an item cheaper than the
+script's best price, the next check sends a 🔍 Claude alert.
 
 It also makes the script better over time: whenever it finds a page the script can read, it
 adds that URL to the item so it's checked every day after that.
@@ -68,5 +69,6 @@ Do not change any code, workflows or other files. Do not post to Discord yoursel
 ## Checking it worked
 
 After 7:15 the repo should have a new `claude: daily findings` commit (on `main` or on
-`claude/findings`). If the 8am digest has no 🔍 Claude section, open the routine's latest run
-in claude.ai/code to see what happened.
+`claude/findings`). Findings only alert when they're cheaper than the script's best price, so
+a quiet Discord is normal. To see what it found, open `data/claude_findings.json` or the
+routine's latest run in claude.ai/code.
