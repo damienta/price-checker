@@ -1,4 +1,4 @@
-import { Bot, MessageSquare, Search } from 'lucide-react'
+import { BellRing, Bot, Search } from 'lucide-react'
 
 import { Reveal, RevealItem } from '@/components/motion/reveal'
 import { AnimatedLink } from '@/components/skiper/animated-link'
@@ -6,38 +6,47 @@ import { SectionTitle } from '@/components/watchlist'
 
 const STEPS = [
   {
-    time: '07:15',
-    icon: Bot,
-    title: 'Claude double-checks',
-    body: 'Searches each item by name, including Amazon and Argos, confirms or disputes yesterday’s prices and adds new links the script can read.',
-  },
-  {
-    time: '08:00',
+    time: 'Every 3h',
     icon: Search,
     title: 'The script checks every source',
-    body: 'Product pages, PriceSpy, PriceRunner, HotUKDeals, eBay and Google Shopping. Only new, in-stock, matching listings count.',
+    body: 'Product pages, PriceSpy, PriceRunner and HotUKDeals, shop by shop. Only new, in-stock, matching listings from shops you haven’t blocked count.',
   },
   {
-    time: '08:01',
-    icon: MessageSquare,
-    title: 'One message in Discord',
-    body: 'Below target, cheaper than yesterday, new deals, Claude’s finds and anything that couldn’t be checked.',
+    time: 'If it matters',
+    icon: BellRing,
+    title: 'An alert in Discord',
+    body: 'When an item hits your target, drops £10 or 5%, or gets a new HotUKDeals post. Nothing changed means no message.',
   },
+  {
+    time: 'Any time',
+    icon: Bot,
+    title: 'Run it from Discord',
+    body: 'Slash commands in your price channel add and remove items, change targets, pause alerts and show today’s prices.',
+  },
+]
+
+const COMMANDS = [
+  ['/add', 'track a link'],
+  ['/remove', 'stop tracking'],
+  ['/target', 'change a target'],
+  ['/prices', 'best prices now'],
+  ['/check', 'check everything now'],
+  ['/stop', 'pause alerts'],
+  ['/start', 'resume alerts'],
+  ['/status', 'alerts on? last check?'],
 ]
 
 const SOURCES = [
   { name: 'PriceSpy UK', href: 'https://pricespy.co.uk' },
   { name: 'PriceRunner UK', href: 'https://www.pricerunner.com' },
   { name: 'HotUKDeals', href: 'https://www.hotukdeals.com' },
-  { name: 'eBay UK', href: 'https://www.ebay.co.uk' },
-  { name: 'Google Shopping', href: 'https://shopping.google.com' },
 ]
 
 export function HowItWorks() {
   return (
     <section id="how" className="py-16 sm:py-24">
       <div className="container-page">
-        <SectionTitle eyebrow="How it works" title="Every morning, on its own" />
+        <SectionTitle eyebrow="How it works" title="Quiet until it matters" />
         <Reveal className="grid gap-5 md:grid-cols-3">
           {STEPS.map(({ time, icon: Icon, title, body }) => (
             <RevealItem key={time} className="glass rounded-2xl p-6">
@@ -52,6 +61,14 @@ export function HowItWorks() {
             </RevealItem>
           ))}
         </Reveal>
+        <ul className="mt-8 flex flex-wrap gap-2" aria-label="Discord commands">
+          {COMMANDS.map(([cmd, what]) => (
+            <li key={cmd} className="rounded-full border border-white/8 bg-white/[0.03] px-3 py-1.5 text-sm">
+              <code className="font-mono text-deal">{cmd}</code>
+              <span className="ml-2 text-muted-foreground">{what}</span>
+            </li>
+          ))}
+        </ul>
         <p className="mt-10 text-sm text-muted-foreground">
           Prices from{' '}
           {SOURCES.map((s, i) => (

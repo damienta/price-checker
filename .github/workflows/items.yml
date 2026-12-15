@@ -8,10 +8,6 @@ permissions:
   contents: write
   issues: write
 
-concurrency:
-  group: price-check
-  cancel-in-progress: false
-
 jobs:
   items:
     # The repo is public, so anyone can open an issue. Only act on the owner's.
@@ -41,17 +37,7 @@ jobs:
         env:
           ISSUE_TITLE: ${{ github.event.issue.title }}
           NUMBER: ${{ github.event.issue.number }}
-        run: |
-          git config user.name "price-checker[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --cached --quiet && exit 0
-          git commit -m "${ISSUE_TITLE} (#${NUMBER})"
-          for attempt in 1 2 3; do
-            git pull --rebase origin main && git push origin HEAD:main && exit 0
-            sleep 5
-          done
-          exit 1
+        run: scripts/save-data.sh "${ISSUE_TITLE} (#${NUMBER})"
 
       - name: Reply and close
         if: always()

@@ -93,7 +93,7 @@ function AddItemDialog({ onClose }: { onClose: () => void }) {
               Track something new
             </h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              Opens a GitHub issue to confirm. It's added and price-checked within a minute or two.
+              Opens a GitHub issue to confirm. It's added and price-checked within a minute or two. In Discord, /add does the same.
             </p>
           </div>
           <button onClick={onClose} aria-label="Close" className="rounded-md p-1 text-muted-foreground hover:text-foreground">

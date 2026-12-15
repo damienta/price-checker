@@ -126,3 +126,11 @@ def test_history_header_is_upgraded(tmp_path):
     rows = store.load_history(tmp_path)
     assert [r["trust"] for r in rows] == ["", "trusted"]
     assert [r["price"] for r in rows] == ["5", "4"]
+
+
+def test_pricespy_december_2026_markup():
+    page = (Path(__file__).parent / "fixtures" / "pricespy_offers_2026_12.html").read_text(encoding="utf-8")
+    offers = extract_offers(page, "https://pricespy.co.uk/product.php?p=13854647", "a")
+    assert len(offers) >= 3
+    assert all(o.source == "PriceSpy" and o.seller and o.url.startswith("https://pricespy.co.uk/go-to-shop/") for o in offers)
+    assert ("A1 Tech Deals", 107.49) in [(o.seller, o.price) for o in offers]

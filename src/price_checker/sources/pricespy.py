@@ -19,7 +19,8 @@ import re
 from price_checker.matching import condition_from_title, parse_price
 from price_checker.models import Offer
 
-_ROW = re.compile(r'data-sentry-component="OfferListItemTopLeft"')
+# Each shop's row. PriceSpy renamed this marker in December 2026; both are accepted.
+_ROW = re.compile(r'data-sentry-component="OfferListItemTopLeft"|data-test="OfferListItem"')
 _LOGO = re.compile(r'<img[^>]*\salt="([^"]+)"')
 # The clickout link (PriceSpy's redirect to that shop's page) and its screen-reader label.
 _LABEL = re.compile(

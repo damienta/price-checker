@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: price-check
+  group: feed
   cancel-in-progress: false
 
 jobs:
@@ -20,18 +20,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --frozen --no-dev
       - run: uv run price-checker feed
       - name: Save the feed
-        run: |
-          git config user.name "price-checker[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/feed.json
-          git diff --cached --quiet && exit 0
-          git commit -m "data: for you feed"
-          for attempt in 1 2 3; do
-            git pull --rebase origin main && git push origin HEAD:main && exit 0
-            sleep 5
-          done
-          exit 1
+        run: scripts/save-data.sh "data: for you feed"

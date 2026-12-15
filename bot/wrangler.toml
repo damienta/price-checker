@@ -1,0 +1,14 @@
+# Cloudflare Worker for the Discord bot. Deploy with `npx wrangler deploy` from this folder.
+name = "price-checker-bot"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+GITHUB_REPO = "damienta/price-checker"
+SITE_URL = "https://damienta.github.io/price-checker/"
+
+# Secrets, set once with `npx wrangler secret put NAME` (never commit them):
+#   DISCORD_PUBLIC_KEY  from the Discord developer portal, General Information
+#   GITHUB_TOKEN        fine-grained token, this repo only, Contents: read and write
+#   OWNER_ID            your Discord user id
+#   CHANNEL_ID          the #prices channel id

@@ -83,12 +83,16 @@ def build_feed(
             errors.append({"feed": feed, "reason": str(exc)})
             continue
         for entry in entries:
-            deal = deals.get(entry["link"])
+            # Each feed tags the same deal's link differently (?utm_campaign=hot, =group-gaming),
+            # so match on HotUKDeals' deal number instead of the link.
+            key = _deal_id(entry["link"])
+            deal = deals.get(key)
             if deal is None:
-                deal = deals[entry["link"]] = _to_deal(entry)
+                deal = deals[key] = _to_deal(entry)
             elif deal.temperature is None and entry.get("temperature"):
                 deal.temperature = int(entry["temperature"])
-            deal.feeds.append(feed)
+            if feed not in deal.feeds:
+                deal.feeds.append(feed)
 
     ranked = []
     for deal in deals.values():
@@ -105,12 +109,22 @@ def build_feed(
     }
 
 
+def _clean_link(link: str) -> str:
+    """The deal page without RSS tracking: everything after "?" is utm_ parameters."""
+    return link.split("?", 1)[0]
+
+
+def _deal_id(link: str) -> str:
+    """HotUKDeals links end in the deal number: /deals/airpods-pro-3-5063723."""
+    return _clean_link(link).rstrip("/").rsplit("-", 1)[-1]
+
+
 def _to_deal(entry: dict[str, str]) -> FeedDeal:
     temperature = entry.get("temperature")
     return FeedDeal(
-        id=entry["link"].rsplit("-", 1)[-1],
+        id=_deal_id(entry["link"]),
         title=entry.get("title", ""),
-        url=entry["link"],
+        url=_clean_link(entry["link"]),
         price=parse_price(entry.get("price", "")),
         merchant=entry.get("merchant", ""),
         category=entry.get("category", ""),

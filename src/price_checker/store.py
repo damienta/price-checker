@@ -87,9 +87,14 @@ def upsert_item(items: list[Item], new: Item) -> tuple[list[Item], bool]:
 
 
 def find_item(items: list[Item], ref: str) -> Item | None:
-    """Look an item up by id, or by name (case and punctuation ignored)."""
-    ref = ref.strip()
-    return next((i for i in items if i.id == ref or i.id == slugify(ref)), None)
+    """Look an item up by id or name, case and punctuation ignored. "apple airpods pro 3" finds
+    the item named "Apple AirPods Pro 3", and "pro 3" does too if no other name contains it."""
+    slug = slugify(ref.strip())
+    exact = next((i for i in items if slug in (i.id, slugify(i.name))), None)
+    if exact:
+        return exact
+    partial = [i for i in items if slug in slugify(i.name) or slug in i.id]
+    return partial[0] if len(partial) == 1 else None
 
 
 def remove_item(item_id: str, base: Path | None = None) -> Item | None:
