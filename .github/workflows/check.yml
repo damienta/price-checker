@@ -58,7 +58,8 @@ jobs:
 
       - name: Save prices to the repo
         if: always()
-        run: scripts/save-data.sh "data: price check $(TZ=Europe/London date '+%Y-%m-%d %H:%M')"
+        run: |
+          scripts/save-data.sh "data: price check $(TZ=Europe/London date '+%Y-%m-%d %H:%M')"
 
       - name: Tell Discord the run failed
         if: failure()
