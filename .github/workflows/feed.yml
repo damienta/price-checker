@@ -26,4 +26,5 @@ jobs:
       - run: uv sync --frozen --no-dev
       - run: uv run price-checker feed
       - name: Save the feed
-        run: scripts/save-data.sh "data: for you feed"
+        run: |
+          scripts/save-data.sh "data: for you feed"

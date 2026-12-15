@@ -39,7 +39,8 @@ jobs:
         if: always()
         env:
           COMMAND: ${{ github.event.client_payload.command }}
-        run: scripts/save-data.sh "discord: /${COMMAND}"
+        run: |
+          scripts/save-data.sh "discord: /${COMMAND}"
 
       - name: Say it failed
         if: failure()
