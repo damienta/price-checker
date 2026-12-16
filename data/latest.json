@@ -1,11 +1,25 @@
 {
-  "checked_at": "2026-12-15T21:07:56+00:00",
+  "checked_at": "2026-12-16T09:37:20+00:00",
   "items": {
     "airpods-pro-3": {
       "name": "Apple AirPods Pro 3",
       "target_price": 160.0,
-      "checked_at": "2026-12-15T21:07:56+00:00",
+      "checked_at": "2026-12-16T09:37:20+00:00",
       "best": {
+        "item_id": "airpods-pro-3",
+        "source": "PriceSpy",
+        "price": 178.49,
+        "url": "https://pricespy.co.uk/go-to-shop/42367/offer/A1T-AJHJUB3VBR?client_id=1551",
+        "seller": "A1 Tech Deals",
+        "title": "Apple AirPods Pro 3 with MagSafe Charging Case (USB-C) - White",
+        "in_stock": true,
+        "condition": "new",
+        "currency": "GBP",
+        "kind": "price",
+        "posted_at": "",
+        "trust": "unverified"
+      },
+      "previous_best": {
         "item_id": "airpods-pro-3",
         "source": "PriceSpy",
         "price": 169.0,
@@ -19,36 +33,8 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_best": {
-        "item_id": "airpods-pro-3",
-        "source": "PriceSpy",
-        "price": 175.0,
-        "url": "https://pricespy.co.uk/product.php?p=15415649",
-        "seller": "cheapest of 14 shops",
-        "title": "Apple AirPods Pro 3 2025 - White",
-        "in_stock": true,
-        "condition": "new",
-        "currency": "GBP",
-        "kind": "price",
-        "posted_at": "",
-        "trust": "unverified"
-      },
-      "previous_checked_at": "2026-12-15T10:59:01+00:00",
+      "previous_checked_at": "2026-12-15T21:07:56+00:00",
       "offers": [
-        {
-          "item_id": "airpods-pro-3",
-          "source": "PriceSpy",
-          "price": 169.0,
-          "url": "https://pricespy.co.uk/go-to-shop/29044/offer/v1%7C940156922661%7C0?client_id=1551",
-          "seller": "eBay",
-          "title": "Genuine Apple AirPods Pro 3 Wireless Earbuds ANC USB-C Live Translation WARRANTY",
-          "in_stock": true,
-          "condition": "new",
-          "currency": "GBP",
-          "kind": "price",
-          "posted_at": "",
-          "trust": "unverified"
-        },
         {
           "item_id": "airpods-pro-3",
           "source": "PriceSpy",
@@ -76,6 +62,20 @@
           "kind": "price",
           "posted_at": "",
           "trust": "trusted"
+        },
+        {
+          "item_id": "airpods-pro-3",
+          "source": "PriceSpy",
+          "price": 179.0,
+          "url": "https://pricespy.co.uk/go-to-shop/29044/offer/v1%7C801007283077%7C0?client_id=1551",
+          "seller": "eBay",
+          "title": "Apple AirPods Pro 3 Wireless Earbuds - Active Noise Cancellation - 100% GENUINE",
+          "in_stock": true,
+          "condition": "new",
+          "currency": "GBP",
+          "kind": "price",
+          "posted_at": "",
+          "trust": "unverified"
         },
         {
           "item_id": "airpods-pro-3",
@@ -132,7 +132,7 @@
     "airpods-4-anc": {
       "name": "Apple AirPods 4 with Active Noise Cancellation",
       "target_price": 100.0,
-      "checked_at": "2026-12-15T21:07:56+00:00",
+      "checked_at": "2026-12-16T09:37:20+00:00",
       "best": {
         "item_id": "airpods-4-anc",
         "source": "PriceSpy",
@@ -150,10 +150,10 @@
       "previous_best": {
         "item_id": "airpods-4-anc",
         "source": "PriceSpy",
-        "price": 107.49,
-        "url": "https://pricespy.co.uk/product.php?p=13854647",
-        "seller": "cheapest of 5 shops",
-        "title": "Apple AirPods 4 Active Noise Cancellation Wireless In-ear - White",
+        "price": 105.99,
+        "url": "https://pricespy.co.uk/go-to-shop/29044/offer/v1%7C307307114141%7C0?client_id=1551",
+        "seller": "eBay",
+        "title": "Apple AirPods 4 with Active Noise Cancellation (ANC) -NEW",
         "in_stock": true,
         "condition": "new",
         "currency": "GBP",
@@ -161,7 +161,7 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-15T10:59:01+00:00",
+      "previous_checked_at": "2026-12-15T21:07:56+00:00",
       "offers": [
         {
           "item_id": "airpods-4-anc",
