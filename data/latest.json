@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-17T22:28:24+00:00",
+  "checked_at": "2026-12-18T05:54:28+00:00",
   "items": {
     "airpods-pro-3": {
       "name": "Apple AirPods Pro 3",
       "target_price": 160.0,
-      "checked_at": "2026-12-17T22:28:24+00:00",
+      "checked_at": "2026-12-18T05:54:28+00:00",
       "best": {
         "item_id": "airpods-pro-3",
         "source": "PriceSpy",
@@ -21,11 +21,11 @@
       },
       "previous_best": {
         "item_id": "airpods-pro-3",
-        "source": "PriceRunner",
-        "price": 177.99,
-        "url": "https://clk.klarna.com/uk/gotostore/v1/fc2d0f9d3d629fae5129a6376f45819c?productId=3533707731",
-        "seller": "easyShop",
-        "title": "Apple AirPods Pro 3 Wireless Earbuds ANC, Spatial Audio, USB-C Charging MFHP4",
+        "source": "PriceSpy",
+        "price": 178.49,
+        "url": "https://pricespy.co.uk/go-to-shop/42367/offer/A1T-AJHJUB3VBR?client_id=1551",
+        "seller": "A1 Tech Deals",
+        "title": "Apple AirPods Pro 3 with MagSafe Charging Case (USB-C) - White",
         "in_stock": true,
         "condition": "new",
         "currency": "GBP",
@@ -33,7 +33,7 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-17T18:03:30+00:00",
+      "previous_checked_at": "2026-12-17T22:28:24+00:00",
       "offers": [
         {
           "item_id": "airpods-pro-3",
@@ -81,6 +81,20 @@
           "item_id": "airpods-pro-3",
           "source": "PriceSpy",
           "price": 179.0,
+          "url": "https://pricespy.co.uk/go-to-shop/1751/offer/B0FQF32239?client_id=1551",
+          "seller": "Amazon.co.uk",
+          "title": "Apple AirPods Pro 3 Wireless Earbuds, Active Noise Cancellation, Live Translation, Heart Rate Sensing, Hearing Aid Feature, Bluetooth Headphones, Spatial Audio, High‑Fidelity Sound, USB‑C Charging",
+          "in_stock": true,
+          "condition": "new",
+          "currency": "GBP",
+          "kind": "price",
+          "posted_at": "",
+          "trust": "trusted"
+        },
+        {
+          "item_id": "airpods-pro-3",
+          "source": "PriceSpy",
+          "price": 179.0,
           "url": "https://pricespy.co.uk/go-to-shop/15135/offer/8922908?client_id=1551",
           "seller": "Argos",
           "title": "Apple AirPods Pro 3 with MagSafe Charging Case",
@@ -98,20 +112,6 @@
           "url": "https://pricespy.co.uk/go-to-shop/42857/offer/10405108?client_id=1551",
           "seller": "Joybuy",
           "title": "Apple AirPods Pro 3rd Generation Wireless Noise Cancelling Earbuds",
-          "in_stock": true,
-          "condition": "new",
-          "currency": "GBP",
-          "kind": "price",
-          "posted_at": "",
-          "trust": "unverified"
-        },
-        {
-          "item_id": "airpods-pro-3",
-          "source": "PriceSpy",
-          "price": 187.99,
-          "url": "https://pricespy.co.uk/go-to-shop/40430/offer/55996075868538?client_id=1551",
-          "seller": "Gadcet",
-          "title": "Apple AirPods Pro 3 Wireless Earbuds – Noise Cancelling, Spatial Audio, Heart Rate & Hearing Features, USB-C - New",
           "in_stock": true,
           "condition": "new",
           "currency": "GBP",
@@ -160,7 +160,7 @@
     "airpods-4-anc": {
       "name": "Apple AirPods 4 with Active Noise Cancellation",
       "target_price": 100.0,
-      "checked_at": "2026-12-17T22:28:24+00:00",
+      "checked_at": "2026-12-18T05:54:28+00:00",
       "best": {
         "item_id": "airpods-4-anc",
         "source": "PriceSpy",
@@ -189,7 +189,7 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-17T18:03:30+00:00",
+      "previous_checked_at": "2026-12-17T22:28:24+00:00",
       "offers": [
         {
           "item_id": "airpods-4-anc",
@@ -222,24 +222,24 @@
         {
           "item_id": "airpods-4-anc",
           "source": "PriceSpy",
-          "price": 139.0,
-          "url": "https://pricespy.co.uk/go-to-shop/40430/offer/56622118404474?client_id=1551",
-          "seller": "Gadcet",
-          "title": "Apple AirPods 4 with ANC & USB-C Charging Case - New",
+          "price": 129.0,
+          "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10270519?client_id=1551",
+          "seller": "Currys",
+          "title": "APPLE AirPods 4 with Active Noise Cancellation - White, White",
           "in_stock": true,
           "condition": "new",
           "currency": "GBP",
           "kind": "price",
           "posted_at": "",
-          "trust": "unverified"
+          "trust": "trusted"
         },
         {
           "item_id": "airpods-4-anc",
           "source": "PriceSpy",
-          "price": 154.0,
-          "url": "https://pricespy.co.uk/go-to-shop/15126/offer/FD6C020DAD9AA25E2899F3C55B63916B?client_id=1551",
-          "seller": "EE Tech & Gaming",
-          "title": "Apple AirPods 4 with Active Noise Cancellation White Buy Now",
+          "price": 139.0,
+          "url": "https://pricespy.co.uk/go-to-shop/40430/offer/56622118404474?client_id=1551",
+          "seller": "Gadcet",
+          "title": "Apple AirPods 4 with ANC & USB-C Charging Case - New",
           "in_stock": true,
           "condition": "new",
           "currency": "GBP",
