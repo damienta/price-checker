@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-20T05:38:26+00:00",
+  "checked_at": "2026-12-20T12:51:45+00:00",
   "items": {
     "airpods-pro-3": {
       "name": "Apple AirPods Pro 3",
       "target_price": 160.0,
-      "checked_at": "2026-12-20T05:38:26+00:00",
+      "checked_at": "2026-12-20T12:51:45+00:00",
       "best": {
         "item_id": "airpods-pro-3",
         "source": "PriceSpy",
@@ -33,7 +33,7 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-19T23:59:55+00:00",
+      "previous_checked_at": "2026-12-20T05:38:26+00:00",
       "offers": [
         {
           "item_id": "airpods-pro-3",
@@ -132,20 +132,20 @@
     "airpods-4-anc": {
       "name": "Apple AirPods 4 with Active Noise Cancellation",
       "target_price": 100.0,
-      "checked_at": "2026-12-20T05:38:26+00:00",
+      "checked_at": "2026-12-20T12:51:45+00:00",
       "best": {
         "item_id": "airpods-4-anc",
-        "source": "PriceSpy",
-        "price": 105.99,
-        "url": "https://pricespy.co.uk/go-to-shop/29044/offer/v1%7C307307114141%7C0?client_id=1551",
-        "seller": "eBay",
-        "title": "Apple AirPods 4 with Active Noise Cancellation (ANC) -NEW",
-        "in_stock": true,
+        "source": "HotUKDeals",
+        "price": 79.0,
+        "url": "https://www.hotukdeals.com/deals/apple-airpods-4-5069945?utm_source=rss&utm_medium=rss&utm_campaign=group-apple-airpods&utm_content=apple-airpods-4-5069945",
+        "seller": "Argos",
+        "title": "Apple AirPods 4 - Free C&C",
+        "in_stock": null,
         "condition": "new",
         "currency": "GBP",
-        "kind": "price",
-        "posted_at": "",
-        "trust": "unverified"
+        "kind": "deal",
+        "posted_at": "2026-12-20T11:05:17+00:00",
+        "trust": "trusted"
       },
       "previous_best": {
         "item_id": "airpods-4-anc",
@@ -161,8 +161,22 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-19T23:59:55+00:00",
+      "previous_checked_at": "2026-12-20T05:38:26+00:00",
       "offers": [
+        {
+          "item_id": "airpods-4-anc",
+          "source": "HotUKDeals",
+          "price": 79.0,
+          "url": "https://www.hotukdeals.com/deals/apple-airpods-4-5069945?utm_source=rss&utm_medium=rss&utm_campaign=group-apple-airpods&utm_content=apple-airpods-4-5069945",
+          "seller": "Argos",
+          "title": "Apple AirPods 4 - Free C&C",
+          "in_stock": null,
+          "condition": "new",
+          "currency": "GBP",
+          "kind": "deal",
+          "posted_at": "2026-12-20T11:05:17+00:00",
+          "trust": "trusted"
+        },
         {
           "item_id": "airpods-4-anc",
           "source": "PriceSpy",
