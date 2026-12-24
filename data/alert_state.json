@@ -2,13 +2,14 @@
   "items": {
     "airpods-pro-3": {
       "below_target": false,
-      "alerted_price": 177.99,
+      "alerted_price": 219.0,
       "deals_seen_until": "2026-12-17T11:51:20+00:00"
     },
     "airpods-4-anc": {
       "below_target": false,
       "alerted_price": 107.49,
-      "deals_seen_until": "2026-12-20T11:05:17+00:00"
+      "deals_seen_until": "2026-12-20T11:05:17+00:00",
+      "no_price_since": "2026-12-24T19:14:42+00:00"
     }
   }
 }
