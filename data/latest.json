@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-12-27T13:57:40+00:00",
+  "checked_at": "2026-12-27T19:59:47+00:00",
   "items": {
     "airpods-pro-3": {
       "name": "Apple AirPods Pro 3",
       "target_price": 160.0,
-      "checked_at": "2026-12-27T13:57:40+00:00",
+      "checked_at": "2026-12-27T19:59:47+00:00",
       "best": {
         "item_id": "airpods-pro-3",
-        "source": "Apple",
-        "price": 219.0,
-        "url": "https://www.apple.com/uk/shop/product/MFHP4ZM/A/airpods-pro-3",
-        "seller": "",
-        "title": "AirPods Pro 3",
+        "source": "HotUKDeals",
+        "price": 179.0,
+        "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-wireless-earbuds-5075528?utm_source=rss&utm_medium=rss&utm_campaign=group-airpods-pro&utm_content=apple-airpods-pro-3-wireless-earbuds-5075528",
+        "seller": "Amazon",
+        "title": "Apple AirPods Pro 3 Wireless Earbuds",
         "in_stock": null,
         "condition": "new",
         "currency": "GBP",
-        "kind": "price",
-        "posted_at": "",
+        "kind": "deal",
+        "posted_at": "2026-12-27T17:08:14+00:00",
         "trust": "trusted"
       },
       "previous_best": {
@@ -33,8 +33,36 @@
         "posted_at": "",
         "trust": "trusted"
       },
-      "previous_checked_at": "2026-12-27T06:32:43+00:00",
+      "previous_checked_at": "2026-12-27T13:57:40+00:00",
       "offers": [
+        {
+          "item_id": "airpods-pro-3",
+          "source": "HotUKDeals",
+          "price": 179.0,
+          "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-wireless-earbuds-5075528?utm_source=rss&utm_medium=rss&utm_campaign=group-airpods-pro&utm_content=apple-airpods-pro-3-wireless-earbuds-5075528",
+          "seller": "Amazon",
+          "title": "Apple AirPods Pro 3 Wireless Earbuds",
+          "in_stock": null,
+          "condition": "new",
+          "currency": "GBP",
+          "kind": "deal",
+          "posted_at": "2026-12-27T17:08:14+00:00",
+          "trust": "trusted"
+        },
+        {
+          "item_id": "airpods-pro-3",
+          "source": "HotUKDeals",
+          "price": 179.0,
+          "url": "https://www.hotukdeals.com/deals/apple-airpods-pro-3-wireless-earbuds-5075528?utm_source=rss&utm_medium=rss&utm_campaign=group-apple-airpods&utm_content=apple-airpods-pro-3-wireless-earbuds-5075528",
+          "seller": "Amazon",
+          "title": "Apple AirPods Pro 3 Wireless Earbuds",
+          "in_stock": null,
+          "condition": "new",
+          "currency": "GBP",
+          "kind": "deal",
+          "posted_at": "2026-12-27T17:08:14+00:00",
+          "trust": "trusted"
+        },
         {
           "item_id": "airpods-pro-3",
           "source": "Apple",
@@ -82,7 +110,7 @@
     "airpods-4-anc": {
       "name": "Apple AirPods 4 with Active Noise Cancellation",
       "target_price": 100.0,
-      "checked_at": "2026-12-27T13:57:40+00:00",
+      "checked_at": "2026-12-27T19:59:47+00:00",
       "best": null,
       "previous_best": {
         "item_id": "airpods-4-anc",
@@ -98,7 +126,7 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-27T06:32:43+00:00",
+      "previous_checked_at": "2026-12-27T13:57:40+00:00",
       "offers": [],
       "errors": [
         {
