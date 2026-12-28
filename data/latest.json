@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-28T01:41:34+00:00",
+  "checked_at": "2026-12-28T12:25:49+00:00",
   "items": {
     "airpods-pro-3": {
       "name": "Apple AirPods Pro 3",
       "target_price": 160.0,
-      "checked_at": "2026-12-28T01:41:34+00:00",
+      "checked_at": "2026-12-28T12:25:49+00:00",
       "best": {
         "item_id": "airpods-pro-3",
         "source": "HotUKDeals",
@@ -33,7 +33,7 @@
         "posted_at": "2026-12-27T17:08:14+00:00",
         "trust": "trusted"
       },
-      "previous_checked_at": "2026-12-27T19:59:47+00:00",
+      "previous_checked_at": "2026-12-28T01:41:34+00:00",
       "offers": [
         {
           "item_id": "airpods-pro-3",
@@ -110,7 +110,7 @@
     "airpods-4-anc": {
       "name": "Apple AirPods 4 with Active Noise Cancellation",
       "target_price": 100.0,
-      "checked_at": "2026-12-28T01:41:34+00:00",
+      "checked_at": "2026-12-28T12:25:49+00:00",
       "best": null,
       "previous_best": {
         "item_id": "airpods-4-anc",
@@ -126,7 +126,7 @@
         "posted_at": "",
         "trust": "unverified"
       },
-      "previous_checked_at": "2026-12-27T19:59:47+00:00",
+      "previous_checked_at": "2026-12-28T01:41:34+00:00",
       "offers": [],
       "errors": [
         {
