@@ -1210,3 +1210,5 @@ checked_at,item_id,source,seller,price,currency,condition,in_stock,kind,url,titl
 2027-01-01T17:43:08+00:00,airpods-4-anc,PriceRunner,HDEW Cameras,158.99,GBP,new,true,price,https://clk.klarna.com/uk/gotostore/v1/f5b7a362dac7c83fc3537f4b838c390c?productId=3650572392,Apple Airpods 4 with Active Noise Cancellation,unverified
 2027-01-01T17:43:08+00:00,airpods-4-anc,PriceRunner,Gaming Kit,202.34,GBP,new,true,price,https://clk.klarna.com/uk/gotostore/v1/bfa0cade84cdf54c7b36574107412f88?productId=3650572392,Apple AirPods 4 with Active Noise Cancellation,unverified
 2027-01-01T17:43:08+00:00,airpods-4-anc,PriceRunner,MyTrendyPhone,173.0,GBP,new,false,price,https://clk.klarna.com/uk/gotostore/v1/a09a20e31b037da0852152bcc04f0cc9?productId=3650572392,Apple AirPods 4 with Active Noise Cancellation MXP93ZM/A - White,unverified
+2027-01-02T00:09:02+00:00,airpods-pro-3,Apple,,219.0,GBP,new,,price,https://www.apple.com/uk/shop/product/MFHP4ZM/A/airpods-pro-3,AirPods Pro 3,trusted
+2027-01-02T00:09:02+00:00,airpods-pro-3,KRCS,,219.0,GBP,new,,price,https://www.krcs.co.uk/airpods-pro-3,AirPods Pro 3,trusted
